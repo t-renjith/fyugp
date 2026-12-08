@@ -3,77 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FYUGP Course Allotment Results</title>
+  <title>FYUGP Course Allotment — Government College Kasaragod</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
     <div class="header-inner">
       <div class="kicker">Government College Kasaragod • FYUGP</div>
-      <h1>Course Allotment Results</h1>
+      <h1>Course Allotment Portal</h1>
     </div>
   </header>
 
   <main class="container">
-    <section class="controls">
-      <div class="sem-tabs" id="semTabs"></div>
+    <section class="home-grid">
+      <a class="home-card" href="results/">
+        <div class="home-card-top">
+          <span class="home-badge">Published</span>
+        </div>
+        <h2>Allotment Results</h2>
+        <p>View published department-wise and course-wise course allotment lists across semesters.</p>
+        <span class="home-cta">View results &rarr;</span>
+      </a>
 
-      <div class="mode-row">
-        <button class="mode-btn active" id="btnDept" onclick="setMode('departments')">Department Wise</button>
-        <button class="mode-btn" id="btnCourse" onclick="setMode('courses')">Course Wise</button>
-      </div>
-
-      <div class="pill-grid" id="itemGrid"></div>
+      <a class="home-card home-card-muted" href="forms/">
+        <div class="home-card-top">
+          <span class="home-badge home-badge-muted">No active forms</span>
+        </div>
+        <h2>Preference Forms</h2>
+        <p>Submit course preferences during open allotment windows. Currently there are no active forms.</p>
+        <span class="home-cta">View forms &rarr;</span>
+      </a>
     </section>
   </main>
-
-  <script>
-    const INDEX = {{ allotments.semesters | json | safe }};
-    let semIdx = 0;
-    let mode = 'departments';
-
-    function init() {
-      const hash = window.location.hash.replace('#', '');
-      const found = INDEX.findIndex(s => s.id === hash);
-      if (found >= 0) semIdx = found;
-
-      document.getElementById('semTabs').innerHTML = INDEX.map((s, i) => `
-        <button class="sem-btn ${i === semIdx ? 'active' : ''}" onclick="selectSem(${i})">
-          ${esc(s.label)}<span>${esc(s.subtitle)}</span>
-        </button>
-      `).join('');
-      renderLinks();
-    }
-
-    function selectSem(i) {
-      semIdx = i;
-      window.location.hash = INDEX[i].id;
-      document.querySelectorAll('.sem-btn').forEach((b, idx) => b.classList.toggle('active', idx === i));
-      renderLinks();
-    }
-
-    function setMode(m) {
-      mode = m;
-      document.getElementById('btnDept').classList.toggle('active', m === 'departments');
-      document.getElementById('btnCourse').classList.toggle('active', m === 'courses');
-      renderLinks();
-    }
-
-    function renderLinks() {
-      const list = INDEX[semIdx][mode] || [];
-      document.getElementById('itemGrid').innerHTML = list.map(item => `
-        <a class="item-link" href="${esc(item.urlPath)}">
-          <span class="name">${esc(item.name)}</span>
-          <span class="count">${item.count}</span>
-        </a>
-      `).join('') || '<div class="empty">No lists available.</div>';
-    }
-
-    function esc(s) {
-      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-    }
-
-    init();
-  </script>
 </body>
 </html>
