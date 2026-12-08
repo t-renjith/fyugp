@@ -24,7 +24,13 @@ permalink: "{{ pageData.permalink }}"
   <main class="container">
     <div class="nav-row">
       <a class="back-link" href="../../../results/index.html#{{ pageData.semId }}">&larr; Back to All Departments &amp; Courses</a>
-      <span class="badge-pill">{{ pageData.typeLabel }} • {{ pageData.count }} Students</span>
+      <span class="badge-pill" id="countBadge">{{ pageData.typeLabel }} • {{ pageData.count }} Students</span>
+    </div>
+
+    <div class="print-header">
+      <div class="print-kicker">Government College Kasaragod • FYUGP</div>
+      <h2>{{ pageData.name }}</h2>
+      <div class="print-meta">{{ pageData.semLabel }} ({{ pageData.semSubtitle }}) • {{ pageData.typeLabel }} • {{ pageData.count }} Students</div>
     </div>
 
     <section class="card">
@@ -81,6 +87,7 @@ permalink: "{{ pageData.permalink }}"
       {% else %}
       <div class="empty">No students allotted to this list.</div>
       {% endif %}
+      <div class="empty" id="noMatchMsg" style="display: none;">No matching students found.</div>
     </section>
   </main>
 
@@ -88,19 +95,35 @@ permalink: "{{ pageData.permalink }}"
     const CSV_FILE = {{ pageData.file | json | safe }};
     const HEADERS = {{ pageData.headers | json | safe }};
     const ROWS = {{ pageData.rows | json | safe }};
+    const TYPE_LABEL = {{ pageData.typeLabel | json | safe }};
+    const TOTAL_COUNT = {{ pageData.count }};
 
     function filterRows(query) {
       const q = (query || '').trim().toLowerCase();
+      let visible = 0;
       const trs = document.querySelectorAll('#deskTable tbody tr');
       trs.forEach(tr => {
         const show = !q || tr.textContent.toLowerCase().includes(q);
         tr.style.display = show ? '' : 'none';
+        if (show) visible++;
       });
       const cards = document.querySelectorAll('#mobList .m-card');
       cards.forEach(c => {
         const show = !q || (c.dataset.search || '').includes(q);
         c.style.display = show ? '' : 'none';
       });
+
+      const badge = document.getElementById('countBadge');
+      if (badge) {
+        badge.textContent = q
+          ? `${TYPE_LABEL} • Showing ${visible} of ${TOTAL_COUNT}`
+          : `${TYPE_LABEL} • ${TOTAL_COUNT} Students`;
+      }
+
+      const noMatch = document.getElementById('noMatchMsg');
+      if (noMatch && TOTAL_COUNT > 0) {
+        noMatch.style.display = visible === 0 ? 'block' : 'none';
+      }
     }
 
     function downloadCsv() {
