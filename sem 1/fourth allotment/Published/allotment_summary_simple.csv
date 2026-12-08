@@ -1,0 +1,44 @@
+Department,Course,Code,Type,Total Capacity,Total Allocated Seats,Remaining Seats
+Arabic,Arabic for Beginners,KU1MDCARB101,MDC,35,41,-6
+Arabic,Arabic for Business and Entrepreneurship,KU1MDCARB102,MDC,25,27,-2
+Arabic,Elementary Arabic,KU1DSCARB103,Minor 1,30,23,7
+Arabic,Introduction to Arabic Language -Part 1,KU1DSCARB104,Minor 2,30,22,8
+BOTANY,DIVERSITY OF PLANTS I,KU1DSCBOT103,Minor 1,30,40,-10
+CHEMISTRY,FUNDAMENTALS OF THEORETICAL AND NUCLEAR CHEMISTRY,KU1DSCCHE111,Minor 1,40,35,5
+CHEMISTRY,ESSENTIALS OF STRUCTURAL & ANALYTICAL CHEMISTRY,KU1DSCCHE124,Minor 1,40,18,22
+CHEMISTRY,BASICS OF STRUCTURAL & ANALYTICAL CHEMISTRY,KU1DSCCHE115,Minor 2,40,46,-6
+Commerce,Personal Finance Planning,KU1MDCCOM100,MDC,40,42,-2
+Commerce,Accounting for Beginners,KU1DSCCOM101,Minor 1,40,42,-2
+Commerce,Business Statistics,KU1DSCCOM103,Minor 2,40,39,1
+COMPUTER SCIENCE,Fundamentals of Programming with C,KU1DSCCSC101,Minor 1,35,35,0
+Economics,Economics for Beginners,KU1DSCECO102,Minor 2,45,53,-8
+English,English and Artificial Intelligence,KU1MDCENG103,MDC,40,46,-6
+English,Life Writings,KU1DSCENG103,Minor 1,38,55,-17
+Geology,Fundamentals of Geology,KU1MDCGEL101,MDC,30,31,-1
+Geology,Natural Hazards,KU1DSCGEL103,Minor 2,30,32,-2
+Hindi,KU1MDCHIN101 Geeto ke bol Anmol,KU1MDCHIN101,MDC,30,23,7
+Hindi,Hindi Padho aur likho,KU1DSCHIN102,Minor 1,30,18,12
+History,Understanding Social reform movements in kerals,KU1MDCHIS102,MDC,60,60,0
+History,Economic History of Modern India(1600 - 1857),KU1DSCHIS102,Minor 1,50,58,-8
+History,Understanding Modern World,KU1DSCHIS103,Minor 2,50,59,-9
+Kannada,Scientific literature in Kannada,KU1MDCKAN101,MDC,40,19,21
+Kannada,Navodaya Poetry,KU1DSCKAN103,Minor 1,30,10,20
+Kannada,Travel writings in Kannada,KU1DSCKAN104,Minor 2,30,8,22
+Library and Information Science,Information Resources and Learning Platforms,KU1MDCLIB101,MDC,40,49,-9
+MALAYALAM,NAVAMADHYAMA SAMSKARAM,KU1MDCMAL101,MDC,39,44,-5
+MALAYALAM,PRAYOGIKAMALAYALAM,KU1DSCMAL102,Minor 1,39,29,10
+MALAYALAM,INDIAN ITHARA BHASHA SAHITHYAPARICHAYAM,KU1DSCMAL103,Minor 2,39,30,9
+Mathematics,Matrix theory,KU1MDCMAT103,MDC,35,35,0
+Mathematics,"Functions, Calculus and matrices",KU1DSCMAT113,Minor 1,35,37,-2
+Mathematics,Calculus and Matrix Algebra,KU1DSCMAT112,Minor 2,35,36,-1
+Mathematics,Calculus and Coordinate systems,KU1DSCMAT116,Minor 2,35,34,1
+Physics,Physics Around Us,KU1MDCPHY101,MDC,33,33,0
+Physics,Basic Mechanics,KU1DSCPHY112,Minor 1,33,34,-1
+Physics,Introduction to Astrophysics,KU1DSCPHY113,Minor 1,33,30,3
+Physics,Introduction to Computational Physics,KU1DSCPHY116,Minor 2,33,14,19
+Political Science,Understanding Indian Constitution,KU1DSCPOL102,Minor 1,50,57,-7
+Political Science,Principles of Political Science,KU1DSCPOL104,Minor 2,50,59,-9
+Sanskrit,Yoga for Wellness,KU1MDCSAN102,MDC,30,16,14
+Statistics,Basics of Statistics,KU1MDCSTA141,MDC,40,45,-5
+Statistics,Statistical methods,KU1DSCSTA122,Minor 2,40,54,-14
+Zoology,Animals and Environment,KU1DSCZOO102,Minor 2,30,31,-1

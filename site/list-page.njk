@@ -1,0 +1,120 @@
+---
+pagination:
+  data: allotments.pages
+  size: 1
+  alias: pageData
+permalink: "{{ pageData.permalink }}"
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ pageData.name }} — {{ pageData.semLabel }} Allotment</title>
+  <link rel="stylesheet" href="../../../styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="kicker">Government College Kasaragod • {{ pageData.semLabel }} ({{ pageData.semSubtitle }})</div>
+      <h1>{{ pageData.name }}</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="nav-row">
+      <a class="back-link" href="../../../index.html#{{ pageData.semId }}">&larr; Back to All Departments &amp; Courses</a>
+      <span class="badge-pill">{{ pageData.typeLabel }} • {{ pageData.count }} Students</span>
+    </div>
+
+    <section class="card">
+      <div class="card-top">
+        <input
+          class="filter-input"
+          type="search"
+          placeholder="Filter by Name or Register / Admission No..."
+          oninput="filterRows(this.value)"
+        />
+        <div class="actions">
+          <button class="btn" onclick="downloadCsv()">Download CSV</button>
+          <button class="btn btn-primary" onclick="window.print()">Print / PDF</button>
+        </div>
+      </div>
+
+      {% if pageData.rows.length > 0 %}
+      <table class="desktop-table" id="deskTable">
+        <thead>
+          <tr>
+            {% for h in pageData.headers %}
+            <th>{{ h }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in pageData.rows %}
+          <tr>
+            {% for cell in r %}
+            <td>{{ cell }}</td>
+            {% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+
+      <div class="mobile-list" id="mobList">
+        {% for r in pageData.rows %}
+        <div class="m-card" data-search="{{ r | join(' ') | lower }}">
+          <div class="m-card-head">
+            <span>{{ r[0] }}. {{ r[2] }}</span>
+            <span>{{ r[1] }}</span>
+          </div>
+          <div class="m-tags">
+            {% for h in pageData.headers %}
+              {% if loop.index0 >= 3 %}
+              <span class="m-tag"><strong>{{ h | replace(" Allotted Code", "") }}:</strong> {{ r[loop.index0] }}</span>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="empty">No students allotted to this list.</div>
+      {% endif %}
+    </section>
+  </main>
+
+  <script>
+    const CSV_FILE = {{ pageData.file | json | safe }};
+    const HEADERS = {{ pageData.headers | json | safe }};
+    const ROWS = {{ pageData.rows | json | safe }};
+
+    function filterRows(query) {
+      const q = (query || '').trim().toLowerCase();
+      const trs = document.querySelectorAll('#deskTable tbody tr');
+      trs.forEach(tr => {
+        const show = !q || tr.textContent.toLowerCase().includes(q);
+        tr.style.display = show ? '' : 'none';
+      });
+      const cards = document.querySelectorAll('#mobList .m-card');
+      cards.forEach(c => {
+        const show = !q || (c.dataset.search || '').includes(q);
+        c.style.display = show ? '' : 'none';
+      });
+    }
+
+    function downloadCsv() {
+      const lines = [HEADERS, ...ROWS].map(row =>
+        row.map(v => `"${String(v).replace(/"/g, '""')}"`).join(',')
+      );
+      const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = CSV_FILE;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>

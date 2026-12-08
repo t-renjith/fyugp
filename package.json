@@ -1,0 +1,14 @@
+{
+  "name": "fyugp-course-allotment-site",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "csv-parse": "^5.6.0"
+  }
+}

@@ -1,0 +1,44 @@
+Department,Code,Course,Type,Total Capacity,General,PWD,SC,ST,EWS,SEBC EZ,SEBC MUSLIM,OBH,KLM,OBX,SEBC LC
+Arabic,KU1MDCARB101,Arabic for Beginners ,MDC,35,16,2,5,2,4,3,2,1,0,0,0
+Arabic,KU1MDCARB102,Arabic for Business and Entrepreneurship,MDC,25,11,1,4,1,3,2,2,1,0,0,0
+Arabic,KU1DSCARB103,Elementary Arabic,Minor 1 ,30,13,2,5,2,3,2,2,1,0,0,0
+Arabic,KU1DSCARB104,Introduction to Arabic Language -Part 1,Minor 2,30,13,2,5,2,3,2,2,1,0,0,0
+BOTANY,KU1DSCBOT103,DIVERSITY OF PLANTS I,Minor 1,30,13,2,5,2,3,2,2,1,0,0,0
+CHEMISTRY,KU1DSCCHE111,FUNDAMENTALS OF THEORETICAL AND NUCLEAR CHEMISTRY,Minor 1,40,19,2,6,2,4,3,3,1,0,0,0
+CHEMISTRY,KU1DSCCHE124,ESSENTIALS OF STRUCTURAL & ANALYTICAL CHEMISTRY,Minor 1,40,19,2,6,2,4,3,3,1,0,0,0
+CHEMISTRY,KU1DSCCHE115,BASICS OF STRUCTURAL & ANALYTICAL CHEMISTRY,Minor 2,40,19,2,6,2,4,3,3,1,0,0,0
+Commerce,KU1MDCCOM100,Personal Finance Planning,MDC,40,19,2,6,2,4,3,3,1,0,0,0
+Commerce,KU1DSCCOM101,Accounting for Beginners,Minor 1,40,19,2,6,2,4,3,3,1,0,0,0
+Commerce,KU1DSCCOM103,Business Statistics,Minor 2,40,19,2,6,2,4,3,3,1,0,0,0
+COMPUTER SCIENCE,KU1DSCCSC101,Fundamentals of Programming with C,Minor 1,35,16,2,5,2,4,3,2,1,0,0,0
+Economics,KU1DSCECO102,Economics for Beginners,Minor 2,45,21,2,7,2,5,4,3,1,0,0,0
+English,KU1MDCENG103,English and Artificial Intelligence,MDC,40,19,2,6,2,4,3,3,1,0,0,0
+English,KU1DSCENG103,Life Writings,Minor 1,38,17,2,6,2,4,3,3,1,0,0,0
+Geology ,KU1MDCGEL101,Fundamentals of Geology,MDC,30,13,2,5,2,3,2,2,1,0,0,0
+Geology ,KU1DSCGEL103 ,Natural Hazards,Minor 2,30,13,2,5,2,3,2,2,1,0,0,0
+Hindi ,KU1MDCHIN101,KU1MDCHIN101 Geeto ke bol Anmol ,MDC,30,13,2,5,2,3,2,2,1,0,0,0
+Hindi ,KU1DSCHIN102,Hindi Padho aur likho,Minor 1,30,13,2,5,2,3,2,2,1,0,0,0
+History,KU1MDCHIS102,Understanding Social reform movements in kerals,MDC,60,26,3,9,3,6,5,4,1,1,1,1
+History,KU1DSCHIS102,Economic History of Modern India(1600 - 1857),Minor 1,50,19,3,8,3,5,4,4,1,1,1,1
+History,KU1DSCHIS103,Understanding Modern World,Minor 2,50,19,3,8,3,5,4,4,1,1,1,1
+Kannada,KU1MDCKAN101,Scientific literature in Kannada,MDC,40,19,2,6,2,4,3,3,1,0,0,0
+Kannada,KU1DSCKAN103,Navodaya Poetry,Minor 1,30,13,2,5,2,3,2,2,1,0,0,0
+Kannada,KU1DSCKAN104,Travel writings in Kannada,Minor 2,30,13,2,5,2,3,2,2,1,0,0,0
+Library and Information Science ,KU1MDCLIB101,Information Resources and Learning Platforms ,MDC,40,19,2,6,2,4,3,3,1,0,0,0
+MALAYALAM,KU1MDCMAL101,NAVAMADHYAMA SAMSKARAM,MDC,39,18,2,6,2,4,3,3,1,0,0,0
+MALAYALAM,KU1DSCMAL102,PRAYOGIKAMALAYALAM,Minor 1,39,18,2,6,2,4,3,3,1,0,0,0
+MALAYALAM,KU1DSCMAL103,INDIAN ITHARA BHASHA SAHITHYAPARICHAYAM,Minor 2,39,18,2,6,2,4,3,3,1,0,0,0
+Mathematics ,KU1MDCMAT103,Matrix theory,MDC,35,16,2,5,2,4,3,2,1,0,0,0
+Mathematics ,KU1DSCMAT113,"Functions, Calculus and matrices",Minor 1,35,16,2,5,2,4,3,2,1,0,0,0
+Mathematics ,KU1DSCMAT112,Calculus and Matrix Algebra,Minor 2,35,16,2,5,2,4,3,2,1,0,0,0
+Mathematics ,KU1DSCMAT116,Calculus and Coordinate systems,Minor 2,35,16,2,5,2,4,3,2,1,0,0,0
+Physics,KU1MDCPHY101,Physics Around Us,MDC,33,15,2,5,2,3,3,2,1,0,0,0
+Physics,KU1DSCPHY112, Basic Mechanics,Minor 1,33,15,2,5,2,3,3,2,1,0,0,0
+Physics,KU1DSCPHY113, Introduction to Astrophysics,Minor 1,33,15,2,5,2,3,3,2,1,0,0,0
+Physics,KU1DSCPHY116,Introduction to Computational Physics,Minor 2,33,15,2,5,2,3,3,2,1,0,0,0
+Political Science,KU1DSCPOL102, Understanding Indian Constitution,Minor 1,50,19,3,8,3,5,4,4,1,1,1,1
+Political Science,KU1DSCPOL104, Principles of Political Science,Minor 2,50,19,3,8,3,5,4,4,1,1,1,1
+Sanskrit ,KU1MDCSAN102,Yoga for Wellness ,MDC,30,13,2,5,2,3,2,2,1,0,0,0
+Statistics,KU1MDCSTA141,Basics of Statistics,MDC,40,19,2,6,2,4,3,3,1,0,0,0
+Statistics,KU1DSCSTA122,Statistical methods,Minor 2,40,19,2,6,2,4,3,3,1,0,0,0
+Zoology ,KU1DSCZOO102,Animals and Environment ,Minor 2,30,13,2,5,2,3,2,2,1,0,0,0

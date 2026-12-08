@@ -1,0 +1,44 @@
+Department,Course,Code,Type,Total Capacity,Total Allocated Seats,Remaining Seats,General Allocated,PWD Allocated,SC Allocated,ST Allocated,EWS Allocated,SEBC EZ Allocated,SEBC MUSLIM Allocated,OBH Allocated,KLM Allocated,OBX Allocated,SEBC LC Allocated
+Arabic,Arabic for Beginners,KU1MDCARB101,MDC,35,41,-6,36,2,0,0,0,0,3,0,0,0,0
+Arabic,Arabic for Business and Entrepreneurship,KU1MDCARB102,MDC,25,27,-2,23,0,0,0,0,0,4,0,0,0,0
+Arabic,Elementary Arabic,KU1DSCARB103,Minor 1,30,23,7,19,0,0,0,0,0,4,0,0,0,0
+Arabic,Introduction to Arabic Language -Part 1,KU1DSCARB104,Minor 2,30,22,8,15,0,0,0,0,0,7,0,0,0,0
+BOTANY,DIVERSITY OF PLANTS I,KU1DSCBOT103,Minor 1,30,40,-10,19,0,6,2,1,2,8,2,0,0,0
+CHEMISTRY,FUNDAMENTALS OF THEORETICAL AND NUCLEAR CHEMISTRY,KU1DSCCHE111,Minor 1,40,35,5,28,0,1,1,0,1,3,1,0,0,0
+CHEMISTRY,ESSENTIALS OF STRUCTURAL & ANALYTICAL CHEMISTRY,KU1DSCCHE124,Minor 1,40,18,22,12,0,1,0,0,1,4,0,0,0,0
+CHEMISTRY,BASICS OF STRUCTURAL & ANALYTICAL CHEMISTRY,KU1DSCCHE115,Minor 2,40,46,-6,27,0,3,2,2,3,6,2,0,0,1
+Commerce,Personal Finance Planning,KU1MDCCOM100,MDC,40,42,-2,29,0,6,2,0,1,3,1,0,0,0
+Commerce,Accounting for Beginners,KU1DSCCOM101,Minor 1,40,42,-2,29,1,5,2,0,0,4,1,0,0,0
+Commerce,Business Statistics,KU1DSCCOM103,Minor 2,40,39,1,25,0,5,1,0,0,7,1,0,0,0
+COMPUTER SCIENCE,Fundamentals of Programming with C,KU1DSCCSC101,Minor 1,35,35,0,22,0,1,2,4,3,2,1,0,0,0
+Economics,Economics for Beginners,KU1DSCECO102,Minor 2,45,53,-8,24,2,7,3,5,5,4,3,0,0,0
+English,English and Artificial Intelligence,KU1MDCENG103,MDC,40,46,-6,28,1,6,1,1,3,5,1,0,0,0
+English,Life Writings,KU1DSCENG103,Minor 1,38,55,-17,32,0,7,3,0,3,6,4,0,0,0
+Geology,Fundamentals of Geology,KU1MDCGEL101,MDC,30,31,-1,21,1,2,2,0,3,1,1,0,0,0
+Geology,Natural Hazards,KU1DSCGEL103,Minor 2,30,32,-2,20,1,5,2,0,2,1,1,0,0,0
+Hindi,KU1MDCHIN101 Geeto ke bol Anmol,KU1MDCHIN101,MDC,30,23,7,14,0,2,2,1,1,2,1,0,0,0
+Hindi,Hindi Padho aur likho,KU1DSCHIN102,Minor 1,30,18,12,14,1,0,2,0,0,0,1,0,0,0
+History,Understanding Social reform movements in kerals,KU1MDCHIS102,MDC,60,60,0,33,1,9,4,2,5,4,1,1,0,0
+History,Economic History of Modern India(1600 - 1857),KU1DSCHIS102,Minor 1,50,58,-8,26,1,9,3,3,8,5,2,1,0,0
+History,Understanding Modern World,KU1DSCHIS103,Minor 2,50,59,-9,26,2,8,7,3,3,8,1,1,0,0
+Kannada,Scientific literature in Kannada,KU1MDCKAN101,MDC,40,19,21,19,0,0,0,0,0,0,0,0,0,0
+Kannada,Navodaya Poetry,KU1DSCKAN103,Minor 1,30,10,20,9,0,1,0,0,0,0,0,0,0,0
+Kannada,Travel writings in Kannada,KU1DSCKAN104,Minor 2,30,8,22,7,0,0,1,0,0,0,0,0,0,0
+Library and Information Science,Information Resources and Learning Platforms,KU1MDCLIB101,MDC,40,49,-9,27,0,7,3,0,3,3,6,0,0,0
+MALAYALAM,NAVAMADHYAMA SAMSKARAM,KU1MDCMAL101,MDC,39,44,-5,28,2,6,0,3,1,3,1,0,0,0
+MALAYALAM,PRAYOGIKAMALAYALAM,KU1DSCMAL102,Minor 1,39,29,10,23,2,2,0,0,1,1,0,0,0,0
+MALAYALAM,INDIAN ITHARA BHASHA SAHITHYAPARICHAYAM,KU1DSCMAL103,Minor 2,39,30,9,23,1,0,0,0,3,2,1,0,0,0
+Mathematics,Matrix theory,KU1MDCMAT103,MDC,35,35,0,24,1,0,2,3,3,1,1,0,0,0
+Mathematics,"Functions, Calculus and matrices",KU1DSCMAT113,Minor 1,35,37,-2,23,1,3,1,4,2,2,1,0,0,0
+Mathematics,Calculus and Matrix Algebra,KU1DSCMAT112,Minor 2,35,36,-1,23,0,1,2,4,3,2,1,0,0,0
+Mathematics,Calculus and Coordinate systems,KU1DSCMAT116,Minor 2,35,34,1,25,0,0,2,0,3,1,2,1,0,0
+Physics,Physics Around Us,KU1MDCPHY101,MDC,33,33,0,22,0,3,2,3,0,2,1,0,0,0
+Physics,Basic Mechanics,KU1DSCPHY112,Minor 1,33,34,-1,19,0,4,2,3,3,2,1,0,0,0
+Physics,Introduction to Astrophysics,KU1DSCPHY113,Minor 1,33,30,3,21,0,0,2,1,3,2,1,0,0,0
+Physics,Introduction to Computational Physics,KU1DSCPHY116,Minor 2,33,14,19,9,0,1,2,0,0,1,1,0,0,0
+Political Science,Understanding Indian Constitution,KU1DSCPOL102,Minor 1,50,57,-7,26,2,8,4,5,5,5,2,0,0,0
+Political Science,Principles of Political Science,KU1DSCPOL104,Minor 2,50,59,-9,34,0,8,3,2,5,4,3,0,0,0
+Sanskrit,Yoga for Wellness,KU1MDCSAN102,MDC,30,16,14,14,0,0,0,0,2,0,0,0,0,0
+Statistics,Basics of Statistics,KU1MDCSTA141,MDC,40,45,-5,24,1,6,2,4,3,3,2,0,0,0
+Statistics,Statistical methods,KU1DSCSTA122,Minor 2,40,54,-14,28,1,6,2,4,2,10,1,0,0,0
+Zoology,Animals and Environment,KU1DSCZOO102,Minor 2,30,31,-1,20,0,5,2,0,2,1,1,0,0,0

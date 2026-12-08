@@ -1,0 +1,35 @@
+Dept,Course Code,Course Name,Course Type,Capacity,Allocated,Remaining
+Arabic,KU4SECARB202,Arabic For Travel And Tourism,SEC,35,35,0
+Commerce,KU4SECCOM100,Office Secretaryship And Practices,SEC,35,33,2
+Economics,KU4SECECO201,Data Analysis With Spreadsheet,SEC,50,50,0
+English,KU4SECENG202,Interpersonal Skills,SEC,50,50,0
+Geology,KU4SECGEL202,Introduction To Remotesensing And Gis,SEC,30,29,1
+Hindi,KU4SECHIN102,Patkatha Lekhan,SEC,30,10,20
+History,KU4SECHIS202,Archival Studeis,SEC,40,40,0
+Kannada,KU4SECKAN202,Feature Writing In Kannada,SEC,50,26,24
+Malayalam,KU4SECMAL101,Prabhashanakalayum Avatharana Naipuniyum,SEC,50,50,0
+Physical Education,KU4SECPED102,Science Of Exercise,SEC,50,50,0
+Physics,KU4SECPHY101,Fundamentals Of Data Analytics,SEC,33,22,11
+Political Science,KU4SECPOL201,Disaster Management,SEC,50,50,0
+Statistics,KU4SECSTA252,Basics Of Statistical Inference,SEC,30,23,7
+Arabic,KU4VACARB203,Values And Virtues In Arabic Literature,VAC1,35,35,0
+Chemistry,KU4VACCHE101,"Food Additives, Contamination And Safety",VAC1,39,39,0
+Commerce,KU4VACCOM101,Consumer Rights And Protection,VAC1,35,35,0
+English,KU4VACENG205,Inclusiveness And Intersectionality,VAC1,50,50,0
+Hindi,KU4VACHIN105,Hindi Sahitya Aur Paryavaran,VAC1,30,30,0
+History,KU4VACHIS202,Climate And History,VAC1,50,50,0
+Kannada,KU4VACKAN201,Cultural History Of Karnataka,VAC1,50,50,0
+Malayalam,KU4VACMAL103,Janasamskarapadanam-Theyyam,VAC1,50,50,0
+Mathematics,KU4VACMAT203,Latex,VAC1,35,35,0
+Physics,KU4VACPHY102,Green Energy For Sustainability,VAC1,33,33,0
+Arabic,KU4VACARB204,Human Values In Arabic Literature,VAC2,35,35,0
+Commerce,KU4VACCOM102,Environmental Studies And Disaster Management,VAC2,35,35,0
+English,KU4VACENG204,Intellectual And Emotional Intelligence,VAC2,50,50,0
+Hindi,KU4VACHIN106,Jangal Ke Davedar,VAC2,30,30,0
+History,KU4VACHIS203,Gandhian Political Ideologies And Practices,VAC2,50,50,0
+Kannada,KU4VACKAN202,Ancient Kannada Literature,VAC2,50,47,3
+Malayalam,KU4VACMAL102,Paristhithipadanam,VAC2,50,50,0
+Physics,KU4VACPHY103,Scientific Ethics,VAC2,33,33,0
+Political Science,KU4VACPOL203,Electoral Literacy,VAC2,50,50,0
+Sanskrit,KU4VACSAN102,Ecology And Concept Of Sustainable Development In Sanskrit,VAC2,25,16,9
+Zoology,KU4VACZOO103,"Health, Wellbeing And Social Hygiene",VAC2,35,35,0
