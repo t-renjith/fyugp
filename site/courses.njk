@@ -111,7 +111,7 @@ permalink: "courses/index.html"
       const allBtn = `<button class="type-btn ${activeType === 'ALL' ? 'active' : ''}" data-type="ALL" onclick="selectType('ALL')">All (${list.length})</button>`;
       const typeBtns = types.map(t => {
         const cnt = list.filter(c => c.type === t).length;
-        return `<button class="type-btn ${activeType === t ? 'active' : ''}" data-type="${esc(t)}" onclick="selectType('${esc(t)}')">${esc(t)} (${cnt})</button>`;
+        return `<button class="type-btn ${activeType === t ? 'active' : ''}" data-type="${esc(t)}" onclick="selectType(this.dataset.type)">${esc(t)} (${cnt})</button>`;
       }).join('');
       tabsEl.innerHTML = allBtn + typeBtns;
     }

@@ -17,7 +17,7 @@ function loadCourseCatalog(sem, publishedUrlByCode) {
   if (!fs.existsSync(fullPath)) return [];
 
   const raw = fs.readFileSync(fullPath, "utf8");
-  const records = parse(raw, { columns: true, skip_empty_lines: true, relax_column_count: true, trim: true });
+  const records = parse(raw, { bom: true, columns: true, skip_empty_lines: true, relax_column_count: true, trim: true });
   const catalog = [];
 
   for (const r of records) {
@@ -51,6 +51,7 @@ function readCsvFolder(folderPath, sem, type, typeLabel) {
   return files.map((file) => {
     const raw = fs.readFileSync(path.join(folderPath, file), "utf8");
     const records = parse(raw, {
+      bom: true,
       skip_empty_lines: true,
       relax_column_count: true,
     });
