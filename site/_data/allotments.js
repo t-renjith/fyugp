@@ -5,7 +5,7 @@ import { parse } from "csv-parse/sync";
 const ROOT = process.cwd();
 
 const SEMESTERS = [
-  { id: "sem4", label: "Semester 4", subtitle: "VAC1, VAC2 & SEC", dir: "sem4/Published", coursesFile: "sem4/courses.csv" },
+  { id: "sem4", label: "Semester 4", subtitle: "SEC", dir: "sem4/Published", coursesFile: "sem4/courses.csv", excludeVacAllotment: true },
   { id: "sem2", label: "Semester 2", subtitle: "MDC, Minor 1 & Minor 2", dir: "sem 2/Published", coursesFile: "sem 2/courses.csv" },
   { id: "sem6", label: "Semester 6", subtitle: "SEC", dir: "sem 6/Published", coursesFile: "sem 6/courses.csv", defaultType: "SEC" },
   { id: "sem1", label: "Semester 1", subtitle: "MDC, Minor 1 & Minor 2", dir: "sem 1/final allotment/Published", coursesFile: "sem 1/final allotment/allotment_summary.csv" },
@@ -82,8 +82,23 @@ export default function () {
 
   for (const sem of SEMESTERS) {
     const base = path.join(ROOT, sem.dir);
-    const departments = readCsvFolder(path.join(base, "Department Wise"), sem, "dept", "Department Wise");
-    const courses = readCsvFolder(path.join(base, "Course Wise"), sem, "course", "Course Wise");
+    let departments = readCsvFolder(path.join(base, "Department Wise"), sem, "dept", "Department Wise");
+    let courses = readCsvFolder(path.join(base, "Course Wise"), sem, "course", "Course Wise");
+
+    if (sem.excludeVacAllotment) {
+      courses = courses.filter((c) => !/^KU\d+VAC/i.test(c.name));
+      departments = departments.map((d) => {
+        const keepIdx = d.headers
+          .map((h, i) => (/^VAC\d*/i.test(h.trim()) ? -1 : i))
+          .filter((i) => i >= 0);
+        return {
+          ...d,
+          headers: keepIdx.map((i) => d.headers[i]),
+          rows: d.rows.map((r) => keepIdx.map((i) => r[i] ?? "")),
+        };
+      });
+    }
+
     if (departments.length === 0 && courses.length === 0) continue;
 
     const publishedUrlByCode = {};
