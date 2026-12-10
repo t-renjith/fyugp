@@ -6,7 +6,7 @@ const ROOT = process.cwd();
 
 const SEMESTERS = [
   { id: "sem4", label: "Semester 4", subtitle: "SEC", dir: "sem4/Published", coursesFile: "sem4/courses.csv", excludeVacAllotment: true },
-  { id: "sem2", label: "Semester 2", subtitle: "MDC, Minor 1 & Minor 2", dir: "sem 2/Published", coursesFile: "sem 2/courses.csv" },
+  { id: "sem2", label: "Semester 2", subtitle: "MDC, Minor 1 & Minor 2", dir: "sem 2/Published", coursesFile: "sem 2/Courses.csv" },
   { id: "sem6", label: "Semester 6", subtitle: "SEC", dir: "sem 6/Published", coursesFile: "sem 6/courses.csv", defaultType: "SEC" },
   { id: "sem1", label: "Semester 1", subtitle: "MDC, Minor 1 & Minor 2", dir: "sem 1/final allotment/Published", coursesFile: "sem 1/final allotment/allotment_summary.csv" },
 ];
