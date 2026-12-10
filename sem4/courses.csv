@@ -2,10 +2,12 @@ Dept,Course Code,Course Name,Course Type,Capacity
 Arabic,KU4SECARB202,Arabic For Travel And Tourism,SEC,35
 Arabic,KU4VACARB203,Values And Virtues In Arabic Literature,VAC1,35
 Arabic,KU4VACARB204,Human Values In Arabic Literature,VAC2,35
+Botany,KU4VACBOT124,Climate Change and Disaster Management,VAC1,30
 Chemistry,KU4VACCHE101,"Food Additives, Contamination And Safety",VAC1,39
 Commerce ,KU4SECCOM100,Office Secretaryship And Practices ,SEC,35
 Commerce ,KU4VACCOM101,Consumer Rights And Protection ,VAC1,35
 Commerce ,KU4VACCOM102,Environmental Studies And Disaster Management,VAC2,35
+Computer Science,KU4VACSCS105,Intellectual Property rights,VAC2,30
 Economics,KU4SECECO201,Data Analysis With Spreadsheet,SEC,50
 English ,KU4SECENG202,Interpersonal Skills,SEC,50
 English ,KU4VACENG204,Intellectual And Emotional Intelligence ,VAC2,50
@@ -20,16 +22,16 @@ History ,KU4VACHIS203,Gandhian Political Ideologies And Practices,VAC2,50
 Kannada ,KU4SECKAN202,Feature Writing In Kannada,SEC,50
 Kannada ,KU4VACKAN201,Cultural History Of Karnataka,VAC1,50
 Kannada ,KU4VACKAN202,Ancient Kannada Literature,VAC2,50
-Malayalam,KU4VACMAL102,Paristhithipadanam,VAC2,50
-Malayalam,KU4VACMAL103,Janasamskarapadanam-Theyyam,VAC1,50
+Malayalam,KU4VACMAL102,Paristhithipadanam,VAC1,50
+Malayalam,KU4VACMAL103,Janasamskarapadanam-Theyyam,VAC2,50
 Malayalam,KU4SECMAL101,Prabhashanakalayum Avatharana Naipuniyum,SEC,50
 Mathematics,KU4VACMAT203,Latex,VAC1,35
 Physical Education,KU4SECPED102,Science Of Exercise,SEC,50
 Physics,KU4SECPHY101 ,Fundamentals Of Data Analytics,SEC,33
-Physics,KU4VACPHY102,Green Energy For Sustainability,VAC 1,33
-Physics,KU4VACPHY103,Scientific Ethics ,VAC 2,33
+Physics,KU4VACPHY102,Green Energy For Sustainability,VAC1,33
+Physics,KU4VACPHY103,Scientific Ethics ,VAC2,33
 Political Science ,KU4SECPOL201,Disaster Management,SEC,50
-Political Science ,KU4VACPOL203,Electoral Literacy,VAC2,50
+Political Science ,KU4VACPOL203,Electoral Literacy,VAC1,50
 Sanskrit,KU4VACSAN102,Ecology And Concept Of Sustainable Development In Sanskrit ,VAC2,25
 Statistics,KU4SECSTA252,Basics Of Statistical Inference,SEC,30
 Zoology,KU4VACZOO103,"Health, Wellbeing And Social Hygiene",VAC2,35

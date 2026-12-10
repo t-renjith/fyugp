@@ -1,0 +1,198 @@
+---
+permalink: "courses/index.html"
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FYUGP Courses — Government College Kasaragod</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="kicker">Government College Kasaragod • FYUGP</div>
+      <h1>List of Courses</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="nav-row">
+      <a class="back-link" href="../index.html">&larr; Back to Home</a>
+      <span class="badge-pill" id="courseCountBadge"></span>
+    </div>
+
+    <div class="print-header">
+      <div class="print-kicker">Government College Kasaragod • FYUGP</div>
+      <h2 id="printTitle">List of Courses</h2>
+      <div class="print-meta" id="printMeta"></div>
+    </div>
+
+    <section class="controls">
+      <div class="sem-tabs" id="semTabs"></div>
+
+      <div class="type-tabs" id="typeTabs" role="tablist" aria-label="Filter by course type"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-top">
+        <input
+          class="filter-input"
+          id="courseFilter"
+          type="search"
+          placeholder="Filter courses by code, name, or department..."
+          oninput="renderCourseList()"
+        />
+        <div class="actions">
+          <button class="btn btn-primary" onclick="window.print()">Print / PDF</button>
+        </div>
+      </div>
+
+      <div id="courseTableWrap"></div>
+      <div class="mobile-list" id="courseMobList"></div>
+    </section>
+  </main>
+
+  <script>
+    const SEMESTERS = {{ allotments.semesters | json | safe }};
+    let semIdx = 0;
+    let activeType = 'ALL';
+
+    function init() {
+      const hash = window.location.hash.replace('#', '');
+      const found = SEMESTERS.findIndex(s => s.id === hash);
+      if (found >= 0) semIdx = found;
+
+      document.getElementById('semTabs').innerHTML = SEMESTERS.map((s, i) => `
+        <button class="sem-btn ${i === semIdx ? 'active' : ''}" onclick="selectSem(${i})">
+          ${esc(s.label)}<span>${esc(s.subtitle)}</span>
+        </button>
+      `).join('');
+
+      renderTypeTabs();
+      renderCourseList();
+    }
+
+    function selectSem(i) {
+      semIdx = i;
+      activeType = 'ALL';
+      window.location.hash = SEMESTERS[i].id;
+      document.querySelectorAll('#semTabs .sem-btn').forEach((b, idx) => b.classList.toggle('active', idx === i));
+      renderTypeTabs();
+      renderCourseList();
+    }
+
+    function selectType(t) {
+      activeType = t;
+      document.querySelectorAll('#typeTabs .type-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.type === t);
+      });
+      renderCourseList();
+    }
+
+    function getCourseList() {
+      const sem = SEMESTERS[semIdx];
+      return (sem && (sem.courseCatalog || sem.courses)) || [];
+    }
+
+    function renderTypeTabs() {
+      const list = getCourseList();
+      const types = [...new Set(list.map(c => c.type).filter(Boolean))];
+      const tabsEl = document.getElementById('typeTabs');
+
+      if (types.length <= 1) {
+        tabsEl.innerHTML = '';
+        tabsEl.style.display = 'none';
+        return;
+      }
+
+      tabsEl.style.display = 'flex';
+      const allBtn = `<button class="type-btn ${activeType === 'ALL' ? 'active' : ''}" data-type="ALL" onclick="selectType('ALL')">All (${list.length})</button>`;
+      const typeBtns = types.map(t => {
+        const cnt = list.filter(c => c.type === t).length;
+        return `<button class="type-btn ${activeType === t ? 'active' : ''}" data-type="${esc(t)}" onclick="selectType('${esc(t)}')">${esc(t)} (${cnt})</button>`;
+      }).join('');
+      tabsEl.innerHTML = allBtn + typeBtns;
+    }
+
+    function renderCourseList() {
+      const list = getCourseList();
+      const q = (document.getElementById('courseFilter').value || '').trim().toLowerCase();
+
+      const byType = activeType === 'ALL'
+        ? list
+        : list.filter(c => c.type === activeType);
+
+      const filtered = q
+        ? byType.filter(c => `${c.code} ${c.title} ${c.dept} ${c.type}`.toLowerCase().includes(q))
+        : byType;
+
+      const sem = SEMESTERS[semIdx];
+      document.getElementById('courseCountBadge').textContent = (q || activeType !== 'ALL')
+        ? `Showing ${filtered.length} of ${list.length} Courses`
+        : `${list.length} Courses`;
+
+      const typeLabel = activeType === 'ALL' ? 'All Course Types' : activeType;
+      document.getElementById('printTitle').textContent = `${sem ? sem.label : 'Courses'} — List of Courses`;
+      document.getElementById('printMeta').textContent = `${sem && sem.subtitle ? sem.subtitle + ' • ' : ''}${typeLabel} • ${filtered.length} Courses`;
+
+      const tableWrap = document.getElementById('courseTableWrap');
+      const mobList = document.getElementById('courseMobList');
+
+      if (!filtered.length) {
+        tableWrap.innerHTML = '<div class="empty">No matching courses found.</div>';
+        mobList.innerHTML = '';
+        return;
+      }
+
+      tableWrap.innerHTML = `
+        <table class="desktop-table course-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Course Code</th>
+              <th>Course Name</th>
+              <th>Type</th>
+              <th>Department</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${filtered.map((item, idx) => `
+                <tr>
+                  <td>${idx + 1}</td>
+                  <td>${item.urlPath ? `<a class="table-link" href="../${esc(item.urlPath)}">${esc(item.code)}</a>` : `<strong>${esc(item.code)}</strong>`}</td>
+                  <td>${item.urlPath ? `<a class="table-link-plain" href="../${esc(item.urlPath)}">${esc(item.title)}</a>` : esc(item.title)}</td>
+                  <td>${item.type ? `<span class="course-type">${esc(item.type)}</span>` : '—'}</td>
+                  <td>${esc(item.dept || '—')}</td>
+                </tr>
+              `).join('')}
+          </tbody>
+        </table>
+      `;
+
+      mobList.innerHTML = filtered.map((item, idx) => {
+        const inner = `
+          <div class="m-card-head">
+            <span>${idx + 1}. ${esc(item.code)}</span>
+            ${item.type ? `<span class="course-type">${esc(item.type)}</span>` : ''}
+          </div>
+          <div class="m-card-sub">${esc(item.title)}</div>
+          <div class="m-tags">
+            ${item.dept ? `<span class="m-tag"><strong>Dept:</strong> ${esc(item.dept)}</span>` : ''}
+          </div>
+        `;
+        return item.urlPath
+          ? `<a class="m-card m-card-link" href="../${esc(item.urlPath)}">${inner}</a>`
+          : `<div class="m-card">${inner}</div>`;
+      }).join('');
+    }
+
+    function esc(s) {
+      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    init();
+  </script>
+</body>
+</html>

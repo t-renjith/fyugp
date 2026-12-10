@@ -1,17 +1,48 @@
-Dept,Course Code,Course Name,Capacity
-Arabic,KU2MDCARB104,Arabic for Career,30
-Arabic,KU2MDCARB105,Arabic Basics,25
-Chemistry,KU2MDCCHE102,Chemistry in Everyday Life,39
-Commerce,KU2MDCCOM102,Fundamentals of Entrepreneurship,35
-Computer Science,KU2MDCCSC104,Fundamentals of Web Technology,35
-English,KU2MDCENG106,Popular Narratives,50
-Geology,KU2MDCGEL102,Introduction to Geomorphology,30
-Hindi,KU2MDCHIN102,Anudit Malayalam Sahitya,40
-History,KU2MDCHIS106,History of Indian National Movement,50
-Kannada,KU2MDCKAN102,Kannada Film Appreciation,50
-Library & Information Science,KU2MDCLIB102,Digital Librarianship,40
-Malayalam,KU2MDCMAL102,Chalachithra aswadanam,50
-Mathematics,KU2MDCMAT101,Mathematical Reasoning,35
-Physical Education,KU2MDCPED102,Nutrition and Weight Management,50
-Physics,KU2MDCPHY102,Wonders of the Cosmos,33
-Sanskrit,KU2MDCSAN103,Social Ethics in Sanskrit Literature,35
+Dept,Course Code,Course Type,Capacity,Course Name
+Arabic,KU2MDCARB104,MDC,30,Arabic for Career
+Arabic,KU2MDCARB105,MDC,25,Arabic Basics
+Arabic,KU2DSCARB107,Minor 1,25,Functional Arabic
+Arabic,KU2DSCARB109,Minor 2,25,Introduction to Arabic Language Part II
+Botany,KU2DSCBOT106,Minor 1,30,Angiosperm Taxonomy and Morphology
+Chemistry,KU2MDCCHE102,MDC,39,Chemistry in Everyday Life
+Chemistry,KU2DSCCHE111,Minor 1,39,Basic Physical Chemistry and Forensic Chemistry
+Chemistry,KU2DSCCHE114,Minor 1,39,Foundations in Physical and Organic Chemistry
+Chemistry,KU2DSCCHE112,Minor 2,39,Principles of Physical Chemistry and Environmental Chemistry
+Chemistry,KU2DSCCHE115,Minor 2,39,"Foundation in Physical, Organic and Bioinorganic Chemistry"
+Commerce,KU2MDCCOM102,MDC,35,Fundamentals of Entrepreneurship
+Commerce,KU2DSCCOM109,Minor 1,35,Principles of Insurance
+Commerce,KU2DSCCOM110,Minor 2,35,Quantitative Techniques for Business Decision
+Computer Science,KU2MDCCSC104,MDC,35,Fundamentals of Web Technology
+Computer Science,KU2DSCCSC112,Minor 1,35,Basics of Data Analytics
+Economics,KU2DSCECO107,Minor 2,45,Foundations for Economic Analysis
+English,KU2MDCENG106,MDC,50,Popular Narratives
+English,KU2DSCENG110,Minor 1,40,Contemporary Literatures
+Geology,KU2MDCGEL102,MDC,30,Introduction to Geomorphology
+Geology,KU2DSCGEL103,Minor 2,30,Our Ocean
+Hindi,KU2MDCHIN102,MDC,40,Anudit Malayalam Sahitya
+Hindi,KU2DSCHIN111,Minor 1,40,Jeevani Parak Hindi Cinema (जीवनी परक हिन्दी सिनेमा)
+History,KU2MDCHIS106,MDC,50,History of Indian National Movement
+History,KU2DSCHIS108,Minor 1,50,Economic History of India (1858-1947)
+History,KU2DSCHIS109,Minor 2,50,Understanding contemporary world History
+Kannada,KU2MDCKAN102,MDC,50,Kannada Film Appreciation
+Kannada,KU2DSCKAN105,Minor 1,50,Progressive Literature in Kannada
+Kannada,KU2DSCKAN106,Minor 2,50,Modern Poetry and Fiction
+Library & Information Science,KU2MDCLIB102,MDC,40,Digital Librarianship
+Malayalam,KU2MDCMAL102,MDC,50,Chalachithra aswadanam
+Malayalam,KU2DSCMAL107,Minor 1,50,Sthree-Yathra ezhuth
+Malayalam,KU2DSCMAL108,Minor 2,50,Pravasavum sahithyavum
+Mathematics,KU2MDCMAT101,MDC,35,Mathematical Reasoning
+Mathematics,KU2DSCMAT113,Minor 1,35,"Set Theory, Number Theory, Integral Calculus and Fourier Series"
+Mathematics,KU2DSCMAT112,Minor 2,35,"Differential Calculus, Curve Fitting and Coordinate Systems"
+Mathematics,KU2DSCMAT116,Minor 2,35,Multivariable Calculus
+Physical Education,KU2MDCPED102,MDC,50,Nutrition and Weight Management
+Physics,KU2MDCPHY102,MDC,33,Wonders of the Cosmos
+Physics,KU2DSCPHY121,Minor 1,33,"Physics of Atoms, Molecules and Nuclei"
+Physics,KU2DSCPHY122,Minor 2,33,Mathematics for Physical Systems
+Physics,KU2DSCPHY125,Minor 2,33,Digital Electronics
+Physics,KU2DSCPHY126,Minor 1,33,Introduction to AI Tools
+Political Science,KU2DSCPOL105,Minor 1,50,Indian Constitution: Institutions and Processes
+Political Science,KU2DSCPOL107,Minor 2,50,Essentials of Political Science
+Sanskrit,KU2MDCSAN103,MDC,35,Social Ethics in Sanskrit Literature
+Statistics,KU2DSCSTA131,Minor 2,30,Statistics
+Zoology,KU2DSCZOO106,Minor 2,35,Basics of Evolutionary Biology

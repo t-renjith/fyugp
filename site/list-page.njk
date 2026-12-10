@@ -68,15 +68,22 @@ permalink: "{{ pageData.permalink }}"
       </table>
 
       <div class="mobile-list" id="mobList">
+        {% set hasSlNo = pageData.headers[0] == "Sl. No." %}
         {% for r in pageData.rows %}
         <div class="m-card" data-search="{{ r | join(' ') | lower }}">
           <div class="m-card-head">
+            {% if hasSlNo %}
             <span>{{ r[0] }}. {{ r[2] }}</span>
             <span>{{ r[1] }}</span>
+            {% else %}
+            <span>{{ loop.index }}. {{ r[1] }}</span>
+            <span>{{ r[0] }}</span>
+            {% endif %}
           </div>
           <div class="m-tags">
+            {% set tagStart = 3 if hasSlNo else 2 %}
             {% for h in pageData.headers %}
-              {% if loop.index0 >= 3 %}
+              {% if loop.index0 >= tagStart %}
               <span class="m-tag"><strong>{{ h | replace(" Allotted Code", "") }}:</strong> {{ r[loop.index0] }}</span>
               {% endif %}
             {% endfor %}

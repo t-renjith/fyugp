@@ -5,10 +5,34 @@ import { parse } from "csv-parse/sync";
 const ROOT = process.cwd();
 
 const SEMESTERS = [
-  { id: "sem4", label: "Semester 4", subtitle: "VAC1, VAC2 & SEC", dir: "sem4/Published" },
-  { id: "sem2", label: "Semester 2", subtitle: "MDC", dir: "sem 2/Published" },
-  { id: "sem6", label: "Semester 6", subtitle: "SEC", dir: "sem 6/Published" },
+  { id: "sem4", label: "Semester 4", subtitle: "VAC1, VAC2 & SEC", dir: "sem4/Published", coursesFile: "sem4/courses.csv" },
+  { id: "sem2", label: "Semester 2", subtitle: "MDC, Minor 1 & Minor 2", dir: "sem 2/Published", coursesFile: "sem 2/courses.csv" },
+  { id: "sem6", label: "Semester 6", subtitle: "SEC", dir: "sem 6/Published", coursesFile: "sem 6/courses.csv", defaultType: "SEC" },
+  { id: "sem1", label: "Semester 1", subtitle: "MDC, Minor 1 & Minor 2", dir: "sem 1/final allotment/Published", coursesFile: "sem 1/final allotment/allotment_summary.csv" },
 ];
+
+function loadCourseCatalog(sem, publishedUrlByCode) {
+  if (!sem.coursesFile) return [];
+  const fullPath = path.join(ROOT, sem.coursesFile);
+  if (!fs.existsSync(fullPath)) return [];
+
+  const raw = fs.readFileSync(fullPath, "utf8");
+  const records = parse(raw, { columns: true, skip_empty_lines: true, relax_column_count: true, trim: true });
+  const catalog = [];
+
+  for (const r of records) {
+    const code = (r["Course Code"] || r["Code"] || "").trim();
+    if (!code) continue;
+    catalog.push({
+      code,
+      title: (r["Course Name"] || r["Course"] || "").trim() || code,
+      dept: (r["Dept"] || r["Department"] || "").trim(),
+      type: (r["Course Type"] || r["Type"] || sem.defaultType || "").trim(),
+      urlPath: publishedUrlByCode[code] || null,
+    });
+  }
+  return catalog;
+}
 
 function slugify(str) {
   return str
@@ -62,12 +86,21 @@ export default function () {
     const courses = readCsvFolder(path.join(base, "Course Wise"), sem, "course", "Course Wise");
     if (departments.length === 0 && courses.length === 0) continue;
 
+    const publishedUrlByCode = {};
+    for (const c of courses) {
+      const code = c.name.split(" - ")[0].trim();
+      if (code) publishedUrlByCode[code] = c.urlPath;
+    }
+
+    const courseCatalog = loadCourseCatalog(sem, publishedUrlByCode);
+
     semesters.push({
       id: sem.id,
       label: sem.label,
       subtitle: sem.subtitle,
       departments: departments.map(({ name, urlPath, count }) => ({ name, urlPath, count })),
       courses: courses.map(({ name, urlPath, count }) => ({ name, urlPath, count })),
+      courseCatalog,
     });
 
     pages.push(...departments, ...courses);
