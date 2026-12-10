@@ -270,12 +270,15 @@ tr:hover td { background: #f8fafc; }
 .m-card-head {
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
   font-weight: 700;
   font-size: 0.92rem;
   margin-bottom: 4px;
   gap: 8px;
 }
-.m-card-sub { font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; }
+.m-card-head span:first-child { min-width: 0; word-break: break-word; }
+.m-card-head span:last-child { flex-shrink: 0; white-space: nowrap; }
+.m-card-sub { font-size: 0.84rem; color: var(--muted); margin-bottom: 6px; word-break: break-word; }
 .m-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .m-tag {
   font-size: 0.76rem;
@@ -637,10 +640,37 @@ tr:hover td { background: #f8fafc; }
 }
 
 @media (max-width: 640px) {
+  .hero-header { padding: 24px 14px 28px; }
+  header h1 { font-size: 1.15rem; }
+  .hero-sub { font-size: 0.88rem; }
+  .container { margin: 12px auto 28px; padding: 0 10px; }
+  .home-grid { gap: 12px; margin-top: 14px; }
+  .home-card { padding: 18px; }
+  .home-card-top { margin-bottom: 12px; }
+  .controls { padding: 12px; }
+  .sem-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+  .sem-btn { min-width: 0; padding: 8px 6px; font-size: 0.84rem; }
+  .sem-btn span { font-size: 0.68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mode-btn { padding: 9px 10px; font-size: 0.85rem; }
+  .type-tabs { gap: 6px; }
+  .type-btn { padding: 6px 10px; font-size: 0.78rem; }
   .pill-grid, .course-grid { grid-template-columns: 1fr; }
+  .card { padding: 12px; }
+  .card-top { flex-direction: column; align-items: stretch; gap: 8px; }
+  .filter-input { width: 100%; min-width: 0; font-size: 16px; }
+  .actions { width: 100%; }
+  .actions .btn { flex: 1; text-align: center; padding: 9px 12px; font-size: 0.85rem; }
+  .nav-row { gap: 6px; }
+  .back-link { padding: 4px 0; }
   .desktop-table { display: none; }
   .mobile-list { display: block; }
-  .card { padding: 12px; }
+  .site-footer { margin-top: 28px; padding: 16px 0 24px; }
 }
 
 @media print {
