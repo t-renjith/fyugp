@@ -20,14 +20,31 @@ permalink: "forms/index.html"
   <main class="container">
     <div class="nav-row">
       <a class="back-link" href="../index.html">&larr; Back to Home</a>
+      {% if forms.length > 0 %}
+      <span class="badge-pill">{{ forms.length }} Active {{ "Form" if forms.length == 1 else "Forms" }}</span>
+      {% endif %}
     </div>
 
+    {% if forms.length > 0 %}
+    <section class="form-list" aria-label="Active preference forms">
+      {% for f in forms %}
+      <a class="form-card" href="{{ f.url }}" target="_blank" rel="noopener noreferrer">
+        <div class="form-card-main">
+          <span class="home-badge home-badge-live"><span class="dot"></span>Active</span>
+          <h2>{{ f.title }}</h2>
+        </div>
+        <span class="btn btn-primary">Open Form &rarr;</span>
+      </a>
+      {% endfor %}
+    </section>
+    {% else %}
     <section class="card">
       <div class="empty-state">
         <h2>No Active Preference Forms</h2>
         <p>There are no open course preference forms at the moment. Please check back when the next allotment window opens.</p>
       </div>
     </section>
+    {% endif %}
   </main>
 </body>
 </html>

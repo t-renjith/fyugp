@@ -70,25 +70,37 @@
         </div>
       </a>
 
-      <a class="home-card home-card-muted" href="forms/">
+      <a class="home-card{% if forms.length == 0 %} home-card-muted{% endif %}" href="forms/">
         <div class="home-card-top">
-          <div class="home-icon home-icon-muted" aria-hidden="true">
+          <div class="home-icon{% if forms.length == 0 %} home-icon-muted{% endif %}" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
               <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
               <path d="M9 14l2 2 4-4"/>
             </svg>
           </div>
+          {% if forms.length > 0 %}
+          <span class="home-badge home-badge-live"><span class="dot"></span>{{ forms.length }} Active</span>
+          {% else %}
           <span class="home-badge home-badge-muted"><span class="dot"></span>No active forms</span>
+          {% endif %}
         </div>
 
         <h2>Preference Forms</h2>
         <p>Submit course preferences during open allotment windows. Check this section when registration opens.</p>
 
+        {% if forms.length > 0 %}
+        <div class="sem-chips">
+          {% for f in forms %}
+          <span class="sem-chip">{{ f.title }}</span>
+          {% endfor %}
+        </div>
+        {% else %}
         <div class="status-note">Currently closed — no active submission windows</div>
+        {% endif %}
 
         <div class="home-card-foot">
-          <span class="home-cta home-cta-muted">Open preference forms <span aria-hidden="true">&rarr;</span></span>
+          <span class="home-cta{% if forms.length == 0 %} home-cta-muted{% endif %}">Open preference forms <span aria-hidden="true">&rarr;</span></span>
         </div>
       </a>
     </section>
