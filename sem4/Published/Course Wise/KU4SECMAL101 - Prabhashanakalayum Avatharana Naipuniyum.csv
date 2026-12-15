@@ -1,51 +1,51 @@
 Sl. No.,Register Number,Name,Department
-1,GK25ZOOR030,Fathimath Suhara I J,Zoology
-2,GK25MALR009,Bavana A,Malayalam
-3,GK25MALR007,Ayshath Ashfana,Malayalam
-4,GK25ZOOR032,Mariyam Mufeeda P,Zoology
-5,GK25MALR002,ADITHYA P,Malayalam
-6,GK25MALR015,FATHIMATH NAFIYA G J,Malayalam
-7,GK25MALR021,Mushreefa,Malayalam
+1,GK25ARBR024,Khadeejath manseena,Arabic
+2,GK25ARBR035,Ahammad moideen,Arabic
+3,GK25ARBR037,MOHIYUDDEEN NUHUMAN,Arabic
+4,GK25BOTR008,Anjali.N,Botany
+5,GK25BOTR022,Parvathi.K,Botany
+6,GK25BOTR023,Rakshitha R,Botany
+7,GK25BOTR024,SELMA GEORGE,Botany
 8,GK25BOTR025,SIVANANDHANA K E,Botany
-9,GK25MATR027,Vijayanandha T,Mathematics
-10,GK25MALR004,Aleemath Nafiya ky,Malayalam
-11,GK25MALR005,ANAGHA PUSHPAKARAN,Malayalam
-12,GK25MALR012,Fathimath Fida,Malayalam
-13,GK25MATR024,Fahima M,Mathematics
-14,GK25MALR019,Manjushree,Malayalam
-15,GK25BOTR024,SELMA GEORGE,Botany
-16,GK25BOTR008,Anjali.N,Botany
-17,GK25MALR016,Fathimath Sana,Malayalam
-18,GK25ZOOR029,Drishya Mp,Zoology
-19,GK25MATR023,Aishwarya k,Mathematics
-20,GK25MATR025,Sreelakshmi. K. P,Mathematics
-21,GK25MALR023,Parvathi S,Malayalam
-22,GK25CHER035,NAFEESATH NAFIYA N.,Chemistry
-23,GK25ZOOR027,ANANYA S,Zoology
-24,GK25HISR047,Mohammad Ashfaq B.A,History
-25,GK25CHER039,GEO GEORGE,Chemistry
-26,GK25PHYR019,AMAL KRISHNA P,Physics
-27,GK25ARBR024,Khadeejath manseena,Arabic
-28,GK25HISR002,FATHIMA,History
-29,GK25MALR020,Maya.R,Malayalam
-30,GK25ZOOR031,HRITHIKA,Zoology
-31,GK25BOTR022,Parvathi.K,Botany
-32,GK25BOTR023,Rakshitha R,Botany
-33,GK25HISR021,Anusha.T,History
-34,GK25HISR049,Vishnu Madhavan,History
-35,GK25MALR010,DEEPA MADHAVAN K,Malayalam
-36,GK25MATR002,HALEEMATH FAHIMA,Mathematics
-37,GK25MALR029,VIJINA R,Malayalam
-38,GK25ZOOR035,Krishana T Nath,Zoology
-39,GK25ZOOR019,RITHESH K M,Zoology
-40,GK25ENGR034,SIDHARTH P,English
-41,GK25ARBR037,MOHIYUDDEEN NUHUMAN,Arabic
-42,GK25HISR041,Sreenanda . M,History
-43,GK25HISR036,Navya.E,History
-44,GK25ENGR008,Kadeejath farsana k.m,English
-45,GK25MALR033,Pratheeksh. K,Malayalam
-46,GK25ARBR035,Ahammad moideen,Arabic
-47,GK25CHER003,Ayishath Suhana Shirin,Chemistry
-48,GK25CHER005,HASEEBA KULSHU K.H,Chemistry
-49,GK25MALR001,Muhammad shakir km,Malayalam
-50,GK25MALR030,Abhinav.k,Malayalam
+9,GK25CHER003,Ayishath Suhana Shirin,Chemistry
+10,GK25CHER005,HASEEBA KULSHU K.H,Chemistry
+11,GK25CHER035,NAFEESATH NAFIYA N.,Chemistry
+12,GK25CHER039,GEO GEORGE,Chemistry
+13,GK25ENGR008,Kadeejath farsana k.m,English
+14,GK25ENGR034,SIDHARTH P,English
+15,GK25HISR002,FATHIMA,History
+16,GK25HISR021,Anusha.T,History
+17,GK25HISR036,Navya.E,History
+18,GK25HISR041,Sreenanda . M,History
+19,GK25HISR047,Mohammad Ashfaq B.A,History
+20,GK25HISR049,Vishnu Madhavan,History
+21,GK25MALR001,Muhammad shakir km,Malayalam
+22,GK25MALR002,ADITHYA P,Malayalam
+23,GK25MALR004,Aleemath Nafiya ky,Malayalam
+24,GK25MALR005,ANAGHA PUSHPAKARAN,Malayalam
+25,GK25MALR007,Ayshath Ashfana,Malayalam
+26,GK25MALR009,Bavana A,Malayalam
+27,GK25MALR010,DEEPA MADHAVAN K,Malayalam
+28,GK25MALR012,Fathimath Fida,Malayalam
+29,GK25MALR015,FATHIMATH NAFIYA G J,Malayalam
+30,GK25MALR016,Fathimath Sana,Malayalam
+31,GK25MALR019,Manjushree,Malayalam
+32,GK25MALR020,Maya.R,Malayalam
+33,GK25MALR021,Mushreefa,Malayalam
+34,GK25MALR023,Parvathi S,Malayalam
+35,GK25MALR029,VIJINA R,Malayalam
+36,GK25MALR030,Abhinav.k,Malayalam
+37,GK25MALR033,Pratheeksh. K,Malayalam
+38,GK25MATR002,HALEEMATH FAHIMA,Mathematics
+39,GK25MATR023,Aishwarya k,Mathematics
+40,GK25MATR024,Fahima M,Mathematics
+41,GK25MATR025,Sreelakshmi. K. P,Mathematics
+42,GK25MATR027,Vijayanandha T,Mathematics
+43,GK25PHYR019,AMAL KRISHNA P,Physics
+44,GK25ZOOR019,RITHESH K M,Zoology
+45,GK25ZOOR027,ANANYA S,Zoology
+46,GK25ZOOR029,Drishya Mp,Zoology
+47,GK25ZOOR030,Fathimath Suhara I J,Zoology
+48,GK25ZOOR031,HRITHIKA,Zoology
+49,GK25ZOOR032,Mariyam Mufeeda P,Zoology
+50,GK25ZOOR035,Krishana T Nath,Zoology
