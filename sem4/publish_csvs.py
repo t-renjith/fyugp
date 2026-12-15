@@ -60,6 +60,7 @@ def main():
                 'type': re.sub(r'\s+', '', r['Course Type'].strip().upper()),
             }
             for r in csv.DictReader(f)
+            if re.sub(r'\s+', '', r['Course Type'].strip().upper()) == 'SEC'
         }
 
     with open(RESULTS_CSV, mode='r', encoding='utf-8', newline='') as f:
@@ -73,7 +74,7 @@ def main():
 
     dept_fields = [
         'Sl. No.', 'Register Number', 'Name', 'Department',
-        'VAC1 Allotted Code', 'VAC2 Allotted Code', 'SEC Allotted Code',
+        'SEC Allotted Code',
     ]
 
     for dept, s_list in sorted(by_dept.items()):
@@ -88,19 +89,16 @@ def main():
                     'Register Number': s['Register Number'],
                     'Name': s['Name'],
                     'Department': dept,
-                    'VAC1 Allotted Code': s['VAC1 Allotted Code'],
-                    'VAC2 Allotted Code': s['VAC2 Allotted Code'],
                     'SEC Allotted Code': s['SEC Allotted Code'],
                 })
 
-    # 2. Course-wise CSVs
+    # 2. Course-wise CSVs (SEC only)
     by_course = {code: [] for code in courses}
     for r in rows:
         dept = normalize_department(r['Department'])
-        for slot_col in ('VAC1 Allotted Code', 'VAC2 Allotted Code', 'SEC Allotted Code'):
-            code = r[slot_col].strip()
-            if code in by_course:
-                by_course[code].append((r, dept))
+        code = r['SEC Allotted Code'].strip()
+        if code in by_course:
+            by_course[code].append((r, dept))
 
     course_fields = ['Sl. No.', 'Register Number', 'Name', 'Department']
     for code, c_info in sorted(courses.items()):
