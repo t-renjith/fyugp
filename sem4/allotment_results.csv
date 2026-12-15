@@ -28,7 +28,7 @@ GK25CHER010,ADHULLYA K,BSc Chemistry,9.05,KU4VACCHE101,Chemistry,Pref 1,KU4VACHI
 GK25ZOOR012,FATHIMATH KHADEERA M,ZOOLOGY,9.00,KU4VACCHE101,Chemistry,Pref 1,KU4VACZOO103,Zoology,Pref 1,KU4SECPOL201,Political Science,Pref 1
 GK25MATR021,Shruthi.p,Bsc.Mathematics,9.00,KU4VACMAT203,Mathematics,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECSTA252,Statistics,Pref 1
 GK25MATR004,Harisreekrishna T T,Mathematics,9.00,KU4VACMAT203,Mathematics,Pref 1,KU4VACCOM102,Commerce,Pref 1,KU4SECSTA252,Statistics,Pref 1
-GK25CCOR024,NIKITHA,BCOM,9.00,KU4VACCOM101,Commerce,Pref 1,KU4VACCOM102,Commerce,Pref 1,KU4SECECO201,Economics,Pref 1
+GK25CCOR024,NIKITHA,BCOM,9.00,KU4VACCOM101,Commerce,Pref 1,KU4VACCOM102,Commerce,Pref 1,KU4SECHIN102,Hindi,Pref 4
 GK25CHER033,Fathimathul Hana Jabbar,Chemistry,9.00,KU4VACCHE101,Chemistry,Pref 1,KU4VACZOO103,Zoology,Pref 1,KU4SECPED102,Physical Education,Pref 1
 GK25ZOOR014,Maryam Abdul Azeez,Zoology,9.00,KU4VACCHE101,Chemistry,Pref 1,KU4VACZOO103,Zoology,Pref 1,KU4SECPOL201,Political Science,Pref 1
 GK25CCOR037,Khadeejath naziya,Commerce,9.00,KU4VACCOM101,Commerce,Pref 1,KU4VACENG204,English,Pref 1,KU4SECCOM100,Commerce,Pref 1
@@ -100,7 +100,7 @@ GK25CHER041,Sree Lakshmi KV,BSC CHEMISTRY,8.43,KU4VACCHE101,Chemistry,Pref 1,KU4
 GK25ZOOR032,Mariyam Mufeeda P,BSc Zoology,8.43,KU4VACCHE101,Chemistry,Pref 1,KU4VACZOO103,Zoology,Pref 1,KU4SECMAL101,Malayalam,Pref 1
 GK25CSCR010,Rida fathima pf,BSC COMPUTER SCIENCE,8.43,KU4VACARB203,Arabic,Pref 1,KU4VACENG204,English,Pref 1,KU4SECPED102,Physical Education,Pref 1
 GK25ARBR010,AYSHATHU RAEESA MA,HISTORY,8.43,KU4VACMAL103,Malayalam,Pref 1,KU4VACPOL203,Political Science,Pref 1,KU4SECPOL201,Political Science,Pref 1
-GK25ECOR001,Aysha T.H,Economics,8.38,KU4VACENG205,English,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECPOL201,Political Science,Pref 1
+GK25ECOR001,Aysha T.H,Economics,8.38,KU4VACENG205,English,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECECO201,Economics,Dept Allotment
 GK25MATR018,Harshitha,Mathematics,8.38,KU4VACMAT203,Mathematics,Pref 1,KU4VACPHY103,Physics,Pref 1,KU4SECPHY101,Physics,Pref 1
 GK25CSCR014,Fathimath Shifa K,Computer science,8.33,KU4VACCOM101,Commerce,Pref 1,KU4VACHIN106,Hindi,Pref 1,KU4SECPED102,Physical Education,Pref 1
 GK25MATR030,Zulaikath Afeefa Naaz,Mathematics,8.33,KU4VACMAT203,Mathematics,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECSTA252,Statistics,Pref 1
@@ -131,7 +131,7 @@ GK25ECOR008,Fathimath jafna,BA Economics,8.24,KU4VACENG205,English,Pref 1,KU4VAC
 GK25CCOR040,SREENANDHA MADHAVAN,BCOM COOPERATION,8.19,KU4VACCOM101,Commerce,Pref 1,KU4VACCOM102,Commerce,Pref 1,KU4SECCOM100,Commerce,Pref 1
 GK25BOTR015,Amritha. Sasi,Bsc botany,8.19,KU4VACCOM101,Commerce,Pref 1,KU4VACZOO103,Zoology,Pref 1,KU4SECPOL201,Political Science,Pref 1
 GK25MALR021,Mushreefa,Malayalm,8.19,KU4VACMAL103,Malayalam,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECMAL101,Malayalam,Pref 1
-GK25CCOR026,SANGEETHA.K,BCOM,8.19,KU4VACCOM101,Commerce,Pref 1,KU4VACCOM102,Commerce,Pref 1,KU4SECECO201,Economics,Pref 1
+GK25CCOR026,SANGEETHA.K,BCOM,8.19,KU4VACCOM101,Commerce,Pref 1,KU4VACCOM102,Commerce,Pref 1,KU4SECHIN102,Hindi,Pref 4
 GK25CHER026,Abdul Vahid D,Chemistry,8.19,KU4VACCHE101,Chemistry,Pref 1,KU4VACZOO103,Zoology,Pref 1,KU4SECPED102,Physical Education,Pref 1
 GK25ARBR011,Dirina souparnika,Arabic,8.19,KU4VACARB203,Arabic,Pref 1,KU4VACENG204,English,Pref 1,KU4SECENG202,English,Pref 1
 GK25HISR024,ASWATHI B,BA HISTORY,8.14,KU4VACMAL103,Malayalam,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECHIS202,History,Pref 1
@@ -150,7 +150,7 @@ GK25CCOR045,Jishnu Nair M,Bcom,8.10,KU4VACCOM101,Commerce,Pref 1,KU4VACMAL102,Ma
 GK25CSCR025,Vaishnavi N,Computer science,8.10,KU4VACMAL103,Malayalam,Pref 1,KU4VACENG204,English,Pref 1,KU4SECPED102,Physical Education,Pref 1
 GK25ECOR041,PRAJINA.V,BA Economics,8.10,KU4VACMAL103,Malayalam,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECECO201,Economics,Pref 1
 GK25MATR033,Shrianushanath V,Mathematics,8.05,KU4VACMAT203,Mathematics,Pref 1,KU4VACSAN102,Sanskrit,Pref 1,KU4SECSTA252,Statistics,Pref 1
-GK25ECOR013,Ayshath Nabeela MA,BA Economics,8.05,KU4VACENG205,English,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECPOL201,Political Science,Pref 1
+GK25ECOR013,Ayshath Nabeela MA,BA Economics,8.05,KU4VACENG205,English,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECECO201,Economics,Dept Allotment
 GK25BOTR002,Aysha Shirin,Botany,8.05,KU4VACCHE101,Chemistry,Pref 1,KU4VACENG204,English,Pref 2,KU4SECPOL201,Political Science,Pref 1
 GK25ENGR024,AMRITHA CH,English,8.05,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECPOL201,Political Science,Pref 1
 GK25ARBR015,Fathimath Amna jasmin km,Arabic,8.05,KU4VACARB203,Arabic,Pref 1,KU4VACARB204,Arabic,Pref 1,KU4SECARB202,Arabic,Pref 1
@@ -173,7 +173,7 @@ GK25CHER024,KAVYASHRI,CHEMISTRY,7.90,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Ka
 GK25MATR028,Vismaya. M,Mathematics,7.90,KU4VACMAT203,Mathematics,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECSTA252,Statistics,Pref 1
 GK25KANR028,Mokshitha,Kannada,7.90,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECKAN202,Kannada,Pref 1
 GK25ECOR015,GAYATHRI,B. A ECONOMICS,7.86,KU4VACHIS202,History,Pref 1,KU4VACPOL203,Political Science,Pref 1,KU4SECECO201,Economics,Pref 1
-GK25ECOR007,Fathimath Bushra,Economics,7.86,KU4VACENG205,English,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECPOL201,Political Science,Pref 1
+GK25ECOR007,Fathimath Bushra,Economics,7.86,KU4VACENG205,English,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECECO201,Economics,Dept Allotment
 GK25KANR031,Saritha,KANNADA,7.81,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECKAN202,Kannada,Pref 1
 GK25HISR031,GEETHU VIJAYAN K,BA HISTORY,7.81,KU4VACMAL103,Malayalam,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECHIS202,History,Pref 1
 GK25MALR012,Fathimath Fida,Malayalam,7.81,KU4VACMAL103,Malayalam,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECMAL101,Malayalam,Pref 1
@@ -187,10 +187,10 @@ GK25ECOR014,Bhadra S,Economics,7.81,KU4VACHIS202,History,Pref 1,KU4VACHIN106,Hin
 GK25ECOR049,Amruth M S,BA ECONOMICS,7.81,KU4VACCOM101,Commerce,Pref 1,KU4VACPOL203,Political Science,Pref 1,KU4SECECO201,Economics,Pref 1
 GK25ZOOR025,Sinchana.R.K,BSc Zoology,7.76,KU4VACHIS202,History,Pref 2,KU4VACKAN202,Kannada,Pref 1,KU4SECPED102,Physical Education,Pref 1
 GK25CHER020,SREENANDA. P. P,BSC CHEMISTRY,7.76,KU4VACHIS202,History,Pref 2,KU4VACHIS203,History,Pref 1,KU4SECPED102,Physical Education,Pref 1
-GK25HISR029,Fathimath jasmina cp,BA history,7.76,KU4VACENG205,English,Pref 1,KU4VACPOL203,Political Science,Pref 1,KU4SECECO201,Economics,Pref 1
+GK25HISR029,Fathimath jasmina cp,BA history,7.76,KU4VACENG205,English,Pref 1,KU4VACPOL203,Political Science,Pref 1,KU4SECPOL201,Political Science,Pref 2
 GK25ENGR030,Ramitha KM,English,7.76,KU4VACMAL103,Malayalam,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECPOL201,Political Science,Pref 1
 GK25CSCR002,Ayshath salwa,Bsc computer science,7.76,KU4VACARB203,Arabic,Pref 1,KU4VACCOM102,Commerce,Pref 1,KU4SECPOL201,Political Science,Pref 1
-GK25ECOR034,AYSHATH AFEEFA. S.P,ECONOMICS,7.76,KU4VACHIS202,History,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECMAL101,Malayalam,Pref 1
+GK25ECOR034,AYSHATH AFEEFA. S.P,ECONOMICS,7.76,KU4VACHIS202,History,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECECO201,Economics,Dept Allotment
 GK25HISR026,DEVIKA BIJU,HISTORY,7.71,KU4VACMAL103,Malayalam,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECPOL201,Political Science,Pref 1
 GK25MALR024,Ramlath Abida,Malayalam,7.71,KU4VACHIS202,History,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECHIS202,History,Pref 1
 GK25PHYR011,AABHERI. V. V,BSC PHYSICS,7.71,KU4VACPHY102,Physics,Pref 1,KU4VACMAL102,Malayalam,Pref 1,KU4SECPHY101,Physics,Pref 1
@@ -293,7 +293,7 @@ GK25MATR010,Sradha K,Mathematics,7.10,KU4VACMAT203,Mathematics,Pref 1,KU4VACCOM1
 GK25CHER039,GEO GEORGE,Chemistry,7.10,KU4VACMAL103,Malayalam,Pref 1,KU4VACPOL203,Political Science,Pref 3,KU4SECMAL101,Malayalam,Pref 1
 GK25ENGR025,Sameeksha.p,BA English,7.10,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECHIN102,Hindi,Pref 2
 GK25ECOR043,Sharanya R,Economics,7.05,KU4VACHIS202,History,Pref 1,KU4VACPOL203,Political Science,Pref 1,KU4SECECO201,Economics,Pref 1
-GK25ECOR038,Fathimath shahima,B.A ECONOMICS,7.05,KU4VACMAL103,Malayalam,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECMAL101,Malayalam,Pref 2
+GK25ECOR038,Fathimath shahima,B.A ECONOMICS,7.05,KU4VACMAL103,Malayalam,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECECO201,Economics,Dept Allotment
 GK25BOTR020,Krishna priya p.k,BOTANY,7.05,KU4VACHIS202,History,Pref 2,KU4VACCOM102,Commerce,Pref 2,KU4SECGEL202,Geology,Pref 2
 GK25ZOOR009,Ashwitha G K,Zoology,7.05,KU4VACENG205,English,Pref 2,KU4VACSAN102,Sanskrit,Pref 2,KU4SECHIN102,Hindi,Pref 3
 GK25ENGR002,Fathima k,BA English,7.00,KU4VACENG205,English,Pref 1,KU4VACARB204,Arabic,Pref 2,KU4SECENG202,English,Pref 1
@@ -315,7 +315,7 @@ GK25MALR020,Maya.R,BA Malayalam,6.90,KU4VACMAL103,Malayalam,Pref 1,KU4VACPOL203,
 GK25ZOOR031,HRITHIKA,BSC ZOOLOGY,6.90,KU4VACMAL103,Malayalam,Pref 1,KU4VACCOM102,Commerce,Pref 4,KU4SECMAL101,Malayalam,Pref 2
 GK25ARBR031,UMAIBA BEEVI B,BA ARABIC,6.90,KU4VACHIS202,History,Pref 1,KU4VACARB204,Arabic,Pref 2,KU4SECARB202,Arabic,Pref 1
 GK25HISR014,SHINU S S,History,6.90,KU4VACHIS202,History,Pref 1,KU4VACHIS203,History,Pref 1,KU4SECHIN102,Hindi,Pref 2
-GK25ARBR038,Muhammad mahroof y m,BA arabic,6.81,KU4VACCOM101,Commerce,Pref 1,KU4VACARB204,Arabic,Pref 2,KU4SECECO201,Economics,Pref 1
+GK25ARBR038,Muhammad mahroof y m,BA arabic,6.81,KU4VACCOM101,Commerce,Pref 1,KU4VACARB204,Arabic,Pref 2,KU4SECCOM100,Commerce,Pref 2
 GK25GELR004,HARINANDA. C,BSC GEOLOGY,6.81,KU4VACPHY102,Physics,Pref 1,KU4VACPHY103,Physics,Pref 4,KU4SECGEL202,Geology,Pref 1
 GK25CSCR018,Nikith k,Computer science,6.81,KU4VACHIN105,Hindi,Pref 1,KU4VACHIN106,Hindi,Pref 2,KU4SECENG202,English,Pref 2
 GK25ARBR014,FATHIMATH aflaha,Arabic,6.81,KU4VACHIS202,History,Pref 4,KU4VACARB204,Arabic,Pref 3,KU4SECARB202,Arabic,Pref 1
@@ -326,7 +326,7 @@ GK25ECOR024,Pavithra,BA Economics,6.76,KU4VACHIS202,History,Pref 2,KU4VACHIS203,
 GK25BOTR023,Rakshitha R,Botany,6.71,KU4VACPHY102,Physics,Pref 3,KU4VACPOL203,Political Science,Pref 4,KU4SECMAL101,Malayalam,Pref 1
 GK25ECOR025,Rakshitha. B,BA ECONOMICS,6.71,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECECO201,Economics,Pref 1
 GK25MATR005,NIVEDHITHA P,Mathematics,6.71,KU4VACMAT203,Mathematics,Pref 1,KU4VACSAN102,Sanskrit,Pref 1,KU4SECSTA252,Statistics,Pref 1
-GK25CCOR016,ATHIRA RAVI. K,BCOM,6.71,KU4VACHIS202,History,Pref 3,KU4VACCOM102,Commerce,Pref 1,KU4SECECO201,Economics,Pref 1
+GK25CCOR016,ATHIRA RAVI. K,BCOM,6.71,KU4VACHIS202,History,Pref 3,KU4VACCOM102,Commerce,Pref 1,KU4SECSTA252,Statistics,Pref 3
 GK25ARBR005,Ayshath Farzana C.S,Arabic,6.71,KU4VACHIS202,History,Pref 3,KU4VACARB204,Arabic,Pref 2,KU4SECARB202,Arabic,Pref 1
 GK25HISR021,Anusha.T,BA History,6.67,KU4VACHIS202,History,Pref 1,KU4VACHIS203,History,Pref 2,KU4SECMAL101,Malayalam,Pref 1
 GK25HISR001,Ayshath Eshana,BA HISTORY,6.67,KU4VACHIS202,History,Pref 2,KU4VACARB204,Arabic,Pref 1,KU4SECARB202,Arabic,Pref 2
@@ -340,7 +340,7 @@ GK25PHYR005,Harshith.k,Physics,6.57,KU4VACMAT203,Mathematics,Pref 1,KU4VACPHY103
 GK25CSCR021,ANUSHA P,BSC COMPUTER SCIENCE,6.57,KU4VACMAT203,Mathematics,Pref 2,KU4VACPOL203,Political Science,Pref 3,KU4SECENG202,English,Pref 1
 GK25CSCR027,Vishnu Priya k,Computer science,6.57,KU4VACHIS202,History,Pref 3,KU4VACHIS203,History,Pref 3,KU4SECENG202,English,Pref 1
 GK25CSCR015,NAMITHA C B,COMPUTER SCIENCE,6.57,KU4VACHIS202,History,Pref 2,KU4VACHIS203,History,Pref 2,KU4SECENG202,English,Pref 1
-GK25ARBR021,ISHA MAJEED,BA ARABIC,6.57,KU4VACHIS202,History,Pref 5,KU4VACARB204,Arabic,Pref 2,KU4SECECO201,Economics,Pref 2
+GK25ARBR021,ISHA MAJEED,BA ARABIC,6.57,KU4VACHIS202,History,Pref 5,KU4VACARB204,Arabic,Pref 2,KU4SECCOM100,Commerce,Pref 3
 GK25ENGR032,Sameeksha BS,English,6.57,KU4VACHIS202,History,Pref 2,KU4VACCOM102,Commerce,Pref 1,KU4SECENG202,English,Pref 1
 GK25HISR043,Vidya. K,History,6.52,KU4VACHIS202,History,Pref 1,KU4VACHIS203,History,Pref 2,KU4SECHIS202,History,Pref 1
 GK25HISR016,REKHA CH,History,6.52,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECHIS202,History,Pref 1
@@ -384,7 +384,7 @@ GK25CHER014,Fathimath Rifa,BSc Chemistry,0,KU4VACMAT203,Mathematics,Pref 5,KU4VA
 GK25HISR041,Sreenanda . M,History,0,KU4VACHIN105,Hindi,Pref 4,KU4VACPOL203,Political Science,Pref 3,KU4SECMAL101,Malayalam,Pref 1
 GK25HISR036,Navya.E,BA History,0,KU4VACHIN105,Hindi,Pref 4,KU4VACPOL203,Political Science,Pref 3,KU4SECMAL101,Malayalam,Pref 1
 GK25ENGR008,Kadeejath farsana k.m,B A English,0,Not Allotted,,N/A,KU4VACARB204,Arabic,Pref 2,KU4SECMAL101,Malayalam,Pref 3
-GK25ECOR022,Nafiya,Economics,0,KU4VACKAN201,Kannada,Pref 4,KU4VACKAN202,Kannada,Pref 4,KU4SECCOM100,Commerce,Pref 1
+GK25ECOR022,Nafiya,Economics,0,KU4VACKAN201,Kannada,Pref 4,KU4VACKAN202,Kannada,Pref 4,KU4SECECO201,Economics,Dept Allotment
 Gk25HISRO35,KESIYA RAGHAVAN,BA HISTORY,0,KU4VACHIN105,Hindi,Pref 5,KU4VACPOL203,Political Science,Pref 3,KU4SECHIS202,History,Pref 1
 GK25GELR019,SREELAKSHMI C,BSC GEOLOGY,0,KU4VACHIN105,Hindi,Pref 2,KU4VACHIN106,Hindi,Pref 2,KU4SECGEL202,Geology,Pref 1
 GK25GELR014,FATHIMATH RAMSEENA PK,BSC GEOLOGY,0,KU4VACHIN105,Hindi,Pref 2,KU4VACHIN106,Hindi,Pref 2,KU4SECGEL202,Geology,Pref 1
@@ -395,9 +395,9 @@ GK25CHER003,Ayishath Suhana Shirin,Chemistry,0,Not Allotted,,N/A,KU4VACARB204,Ar
 GK25CHER005,HASEEBA KULSHU K.H,Bsc.chemistry,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pref 5,KU4SECMAL101,Malayalam,Pref 3
 GK25MALR032,Aryan K Chandran,BA MALAYALAM,0,Not Allotted,,N/A,KU4VACPOL203,Political Science,Pref 3,KU4SECHIS202,History,Pref 1
 GK25CCOR013,Zayed OM,B.com (commerce),0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECHIS202,History,Pref 5
-GK25ARBR029,MARIYAM NAZIYA NK,BCOM COOPERATION,0,KU4VACHIN105,Hindi,Pref 5,Not Allotted,,N/A,KU4SECECO201,Economics,Pref 2
+GK25ARBR029,MARIYAM NAZIYA NK,BCOM COOPERATION,0,KU4VACHIN105,Hindi,Pref 5,Not Allotted,,N/A,KU4SECSTA252,Statistics,Pref 5
 GK25MATR012,Abhishek G,Mathematical,0,KU4VACMAT203,Mathematics,Pref 1,KU4VACPHY103,Physics,Pref 2,KU4SECSTA252,Statistics,Pref 2
-GK25HISR006,Reswan,BA HISTORY,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pref 4,KU4SECECO201,Economics,Pref 3
+GK25HISR006,Reswan,BA HISTORY,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pref 4,KU4SECPOL201,Political Science,Pref 2
 GK25MALR017,Jasmine Fathima,Malayalam,0,KU4VACHIN105,Hindi,Pref 4,KU4VACHIN106,Hindi,Pref 5,KU4SECHIS202,History,Pref 3
 GK25GELR013,DEVIKA P,BSc GEOLOGY,0,KU4VACHIN105,Hindi,Pref 3,KU4VACHIN106,Hindi,Pref 3,KU4SECHIN102,Hindi,Pref 4
 GK25MALR006,Aryasree k,Ba Malayalam,0,KU4VACHIN105,Hindi,Pref 4,KU4VACHIN106,Hindi,Pref 5,KU4SECHIS202,History,Pref 3
@@ -407,7 +407,7 @@ GK25MALR025,Revathi manoj,B A malayalam,0,KU4VACHIN105,Hindi,Pref 4,KU4VACHIN106
 GK25ECOR030,Aparna K V,BA Economics,0,KU4VACHIN105,Hindi,Pref 5,KU4VACHIN106,Hindi,Pref 3,KU4SECECO201,Economics,Pref 1
 GK25HISR022,Aryamohan. T,BA HISTORY,0,KU4VACHIN105,Hindi,Pref 4,KU4VACHIN106,Hindi,Pref 5,KU4SECHIS202,History,Pref 2
 GK25MALR022,PARVATHI C,MALAYALAM,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECHIS202,History,Pref 4
-GK25ARBR020,Fathimath swaliha.p,ARABIC,0,Not Allotted,,N/A,KU4VACHIN106,Hindi,Pref 3,KU4SECECO201,Economics,Pref 2
+GK25ARBR020,Fathimath swaliha.p,ARABIC,0,Not Allotted,,N/A,KU4VACHIN106,Hindi,Pref 3,KU4SECCOM100,Commerce,Pref 4
 GK25ECOR035,Devananda. K,B. A. Economics,0,Not Allotted,,N/A,KU4VACHIN106,Hindi,Pref 5,KU4SECECO201,Economics,Pref 1
 GK25HISR048,Swaraj sk,BA history,0,Not Allotted,,N/A,KU4VACHIN106,Hindi,Pref 5,KU4SECHIS202,History,Pref 2
 GK25BOTR004,IRFANA THASNI C A,Botany,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECPHY101,Physics,Pref 5
@@ -415,9 +415,9 @@ GK25PHYR018,ADITHYAN M,Physics,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pref 3,K
 GK25ARBR025,khadeejath nehla,BA ARABIC,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 4
 GK25MALR011,Fathimath Ashreena,Malayalam,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECHIS202,History,Pref 3
 GK25MATR003,Athulya P V,Mathematics,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pref 1,KU4SECPHY101,Physics,Pref 1
-GK25ECOR026,Rakshitha C.H,BA Economics,0,KU4VACKAN201,Kannada,Pref 2,KU4VACKAN202,Kannada,Pref 1,KU4SECHIS202,History,Pref 3
+GK25ECOR026,Rakshitha C.H,BA Economics,0,KU4VACKAN201,Kannada,Pref 2,KU4VACKAN202,Kannada,Pref 1,KU4SECECO201,Economics,Dept Allotment
 GK25HISR040,Souparnika. N,History,0,Not Allotted,,N/A,KU4VACHIN106,Hindi,Pref 5,KU4SECHIS202,History,Pref 3
-GK25ECOR023,Nireeksha K N,ECONOMICS,0,KU4VACKAN201,Kannada,Pref 2,KU4VACKAN202,Kannada,Pref 1,KU4SECHIS202,History,Pref 3
+GK25ECOR023,Nireeksha K N,ECONOMICS,0,KU4VACKAN201,Kannada,Pref 2,KU4VACKAN202,Kannada,Pref 1,KU4SECECO201,Economics,Dept Allotment
 GK25MALR028,Vaishnavi PR,Malayalm,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECHIS202,History,Pref 2
 GK25CHER027,Chethan kumar k,BSC Chemistry,0,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECHIS202,History,Pref 3
 GK25KANR032,Shlaghya,BA KANNADA,0,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECKAN202,Kannada,Pref 1
@@ -428,7 +428,7 @@ GK25MATR016,DEEPASHREE S,Mathematics,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pr
 GK25CHER034,NABEESATH MISIRIYA P,CHEMISTRY,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pref 4,KU4SECPHY101,Physics,Pref 4
 GK25PHYR007,Bhuvana k,Physics,0,KU4VACKAN201,Kannada,Pref 3,KU4VACPHY103,Physics,Pref 2,KU4SECKAN202,Kannada,Pref 2
 GK25MATR014,MUHAMMED SHANIF A P,Mathematics,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pref 5,KU4SECSTA252,Statistics,Pref 1
-GK25MALR001,Muhammad shakir km,BA MALAYALAM,0,Not Allotted,,N/A,KU4VACSAN102,Sanskrit,Pref 5,KU4SECECO201,Economics,Pref 4
+GK25MALR001,Muhammad shakir km,BA MALAYALAM,0,Not Allotted,,N/A,KU4VACSAN102,Sanskrit,Pref 5,KU4SECMAL101,Malayalam,Pref 2
 GK25PHYR008,LAVANYA A K,Physics,0,KU4VACKAN201,Kannada,Pref 2,KU4VACPHY103,Physics,Pref 1,KU4SECPHY101,Physics,Pref 2
 GK25CCOR029,Anjali,Commerce,0,KU4VACKAN201,Kannada,Pref 2,KU4VACKAN202,Kannada,Pref 3,KU4SECCOM100,Commerce,Pref 2
 GK25CCOR041,ABHISHEK K,BCOM,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 3
@@ -436,18 +436,18 @@ GK25CCOR044,Dhanush M,commerce,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM10
 GK25ENGR037,Shivanandana.O.V,English,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECHIS202,History,Pref 3
 GK25CCOR048,FATHIMA T H,B.com,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 3
 GK25MALR026,Shivanandana,B.A Malayalam,0,Not Allotted,,N/A,KU4VACSAN102,Sanskrit,Pref 5,KU4SECHIS202,History,Pref 2
-GK25KANR020,Farhana p,BA kannada,0,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECECO201,Economics,Pref 4
+GK25KANR020,Farhana p,BA kannada,0,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECHIS202,History,Pref 2
 GK25KANR022,Fathimath Afna,Ba kannada,0,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECKAN202,Kannada,Pref 1
 GK25ARBR012,Fathima Rabab,BA Arabic,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 3
 GK25CCOR003,Ayshath Shaniya K A,Commerce,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 1
 GK25KANR023,Haleemath farahana,B.A kannada,0,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECCOM100,Commerce,Pref 4
 GK25KANR002,Ashwathi.D,BA kannada,0,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECKAN202,Kannada,Pref 1
-GK25ARBR023,Kadeejath fidha,B.A ARABIC,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECECO201,Economics,Pref 3
-GK25MATR029,Zainabath Zulfa MK,Bsc Mathematics,0,Not Allotted,,N/A,Not Allotted,,N/A,Not Allotted,,N/A
+GK25ARBR023,Kadeejath fidha,B.A ARABIC,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 4
+GK25MATR029,Zainabath Zulfa MK,Bsc Mathematics,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECPHY101,Physics,Manual Allotment
 GK25MATR001,Ayshath sefa,Bsc mathematics,0,Not Allotted,,N/A,KU4VACPHY103,Physics,Pref 5,KU4SECSTA252,Statistics,Pref 1
 GK25CCOR011,Ahamed Mishal N.A,Bcom,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 3
-GK25ECOR051,NISHAL,ECONOMICS,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 4
-GK25MALR030,Abhinav.k,MALAYALAM,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECECO201,Economics,Pref 2
+GK25ECOR051,NISHAL,ECONOMICS,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECECO201,Economics,Dept Allotment
+GK25MALR030,Abhinav.k,MALAYALAM,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECMAL101,Malayalam,Pref 3
 GK25KANRO014,Prajwal p,BA Kannada,0,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1,KU4SECKAN202,Kannada,Pref 1
 GK25CHER016,Nandana Jayan,Bsc chemistry,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECHIN102,Hindi,Pref 5
 GK25MALR027,Vaishnavi M,BA Malayalam,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECGEL202,Geology,Pref 5
@@ -456,10 +456,10 @@ GK25ENGR018,Poornashree.m.s,English,0,Not Allotted,,N/A,KU4VACKAN202,Kannada,Pre
 GK25KANR021,Farisa,B.A kannada,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECKAN202,Kannada,Pref 1
 GK25CHER004,Fathima cs,B.S.C  CHEMISTRY,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 2
 GK25ECOR039,Gayathri ks,Economics,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECECO201,Economics,Pref 1
-GK25ECOR010,ABOOBAKER SIDDIQ CM,BA ECONOMICS,0,Not Allotted,,N/A,Not Allotted,,N/A,Not Allotted,,N/A
+GK25ECOR010,ABOOBAKER SIDDIQ CM,BA ECONOMICS,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECECO201,Economics,Dept Allotment
 GK25CSCR006,Fathimath Thabshira C.B,Bsc Computer Science,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECSTA252,Statistics,Pref 3
 GK25BOTR017,Ashitha k,Botany,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 3
-GK25CSCR026,Mohammed Marwan Muneer,Computer Science,0,Not Allotted,,N/A,Not Allotted,,N/A,Not Allotted,,N/A
+GK25CSCR026,Mohammed Marwan Muneer,Computer Science,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECPHY101,Physics,Manual Allotment
 GK25BOTR014,Abhirami.s,Botany,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECPHY101,Physics,Pref 4
 GK25ARBR026,Khadeejath safeena MA,Arabic,0,Not Allotted,,N/A,Not Allotted,,N/A,Not Allotted,,N/A
 GK25HISR018,Akhilesh,History,0,Not Allotted,,N/A,KU4VACKAN202,Kannada,Pref 1,KU4SECKAN202,Kannada,Pref 1
@@ -467,10 +467,10 @@ GK25HISR046,JISHNU SHEKAR K,BA HISTORY,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4
 GK25ARBR008,Ayshath Shabnam K . S,B.A Arabic,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECGEL202,Geology,Pref 1
 GK25ENGR011,Abdulla raihan ps,Ba english,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 3
 GK25KANR013,Nithin raj u,Ba kannada,0,Not Allotted,,N/A,KU4VACKAN202,Kannada,Pref 1,KU4SECKAN202,Kannada,Pref 1
-GK25ECOR018,Amal krishnan ck,B .A ECONOMIC,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 3
+GK25ECOR018,Amal krishnan ck,B .A ECONOMIC,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECECO201,Economics,Dept Allotment
 GK25ARBR036,Mohammed Labeeb,B.A Arabic,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECCOM100,Commerce,Pref 2
-GK25ECOR012,Anagha P S,Economics,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECGEL202,Geology,Pref 3
-GK25ENGR038,ANSHEEDHA FATHIMMA MA,BA ENGLISH,0,Not Allotted,,N/A,Not Allotted,,N/A,Not Allotted,,N/A
-GK25CHER009,Ahammed Ajmal Irfan,CHEMISTRY,0,Not Allotted,,N/A,Not Allotted,,N/A,Not Allotted,,N/A
+GK25ECOR012,Anagha P S,Economics,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECECO201,Economics,Dept Allotment
+GK25ENGR038,ANSHEEDHA FATHIMMA MA,BA ENGLISH,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECHIS202,History,Pref 2
+GK25CHER009,Ahammed Ajmal Irfan,CHEMISTRY,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECPOL201,Political Science,Pref 3
 GK25BOTR001,Adheela Aysha I T,BSc Botany,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECPHY101,Physics,Pref 4
-GK25ECOR047,Abdulla muzzammil T A,BAEconomics,0,Not Allotted,,N/A,Not Allotted,,N/A,Not Allotted,,N/A
+GK25ECOR047,Abdulla muzzammil T A,BAEconomics,0,Not Allotted,,N/A,Not Allotted,,N/A,KU4SECECO201,Economics,Dept Allotment
