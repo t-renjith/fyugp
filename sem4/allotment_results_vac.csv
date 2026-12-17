@@ -254,15 +254,15 @@ GK25CSCR017,Akshith k,Computer Science,7.52,7.52,7.52,KU4VACHIN105,Hindi,Pref 1,
 GK25HISR002,FATHIMA,History,8.00,7.00,7.50,KU4VACMAL102,Malayalam,Pref 1,KU4VACHIS203,History,Pref 1
 GK25CHER038,Vidhula. B. K,Chemistry,7.43,7.57,7.50,KU4VACPHY102,Physics,Pref 2,KU4VACPHY103,Physics,Pref 2
 GK25ECOR032,ATHULYA S.E,Economics,7.71,7.29,7.50,KU4VACCOM101,Commerce,Pref 1,Not Allotted,,N/A
-GK25BOTR024,SELMA GEORGE,Botany,7.38,7.62,7.50,KU4VACMAL102,Malayalam,Pref 1,Not Allotted,,N/A
+GK25BOTR024,SELMA GEORGE,Botany,7.38,7.62,7.50,KU4VACMAL102,Malayalam,Pref 1,KU4VACSCS105,Computer Science,Manual Allotment
 GK25HISR042,Varsha p.k,History,7.33,7.67,7.50,KU4VACHIS202,History,Pref 1,KU4VACHIS203,History,Pref 1
 GK25KANR006,Navyashree.B,Kannada,7.33,7.67,7.50,KU4VACKAN201,Kannada,Pref 1,KU4VACHIS203,History,Pref 1
 GK25BOTR018,Devika.E,BSc Botany,7.62,7.38,7.50,KU4VACHIS202,History,Pref 2,KU4VACHIS203,History,Pref 3
-GK25BOTR008,Anjali.N,Botany,7.48,7.48,7.48,KU4VACMAL102,Malayalam,Pref 1,Not Allotted,,N/A
+GK25BOTR008,Anjali.N,Botany,7.48,7.48,7.48,KU4VACMAL102,Malayalam,Pref 1,KU4VACSCS105,Computer Science,Manual Allotment
 GK25HISR039,Rashmitha T,History,7.52,7.43,7.47,KU4VACMAL102,Malayalam,Pref 1,KU4VACHIS203,History,Pref 1
 GK25CCOR016,Athira Ravi. K,Commerce,8.24,6.71,7.47,KU4VACCOM101,Commerce,Pref 1,KU4VACHIS203,History,Pref 3
 GK25ENGR010,Ummul Judhaira,English,7.71,7.24,7.47,KU4VACCOM101,Commerce,Pref 1,KU4VACARB204,Arabic,Pref 3
-GK25GELR007,SHIVAPRIYA PP,Geology,7.48,7.43,7.46,KU4VACBOT124,Botany,Pref 1,Not Allotted,,N/A
+GK25GELR007,SHIVAPRIYA PP,Geology,7.48,7.43,7.46,KU4VACBOT124,Botany,Pref 1,KU4VACSCS105,Computer Science,Manual Allotment
 GK25ECOR043,SHARANYA R,Economics,7.86,7.05,7.46,KU4VACPOL203,Political Science,Pref 1,KU4VACHIS203,History,Pref 1
 GK25KANR031,SARITHA,Kannada,7.10,7.81,7.46,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25MALR020,Maya.R,Malayalam,8.00,6.90,7.45,KU4VACMAL102,Malayalam,Pref 1,KU4VACHIS203,History,Pref 2
@@ -279,7 +279,7 @@ GK25HISR011,Fahma,History,7.24,7.48,7.36,KU4VACHIS202,History,Pref 1,KU4VACHIS20
 GK25ARBR004,Ayishath shahana sherin,English,8.10,6.62,7.36,KU4VACENG205,English,Pref 1,KU4VACHIS203,History,Pref 1
 GK25HISR009,AYISHATH ANSHIFA BHANU,History,7.43,7.29,7.36,KU4VACPOL203,Political Science,Pref 1,KU4VACHIS203,History,Pref 1
 GK25KANR019,Deeksha g,Kannada,7.48,7.24,7.36,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
-GK25GELR016,KARTHIKA KR,Geology,7.48,7.19,7.34,KU4VACBOT124,Botany,Pref 1,Not Allotted,,N/A
+GK25GELR016,KARTHIKA KR,Geology,7.48,7.19,7.34,KU4VACBOT124,Botany,Pref 1,KU4VACSCS105,Computer Science,Manual Allotment
 GK25CSCR020,Yadhukrishna a,Computer Science,7.71,6.95,7.33,KU4VACENG205,English,Pref 1,KU4VACSCS105,Computer Science,Pref 2
 GK25MATR005,NIVEDHITHA P,Mathematics,7.95,6.71,7.33,KU4VACMAT203,Mathematics,Pref 1,KU4VACSAN102,Sanskrit,Pref 1
 GK25HISR023,Aryananda. T. C,History,7.38,7.29,7.33,KU4VACHIS202,History,Pref 1,KU4VACHIS203,History,Pref 1
@@ -291,7 +291,7 @@ GK25ARBR022,Jesna .M,Arabic,7.14,7.43,7.29,KU4VACENG205,English,Pref 2,KU4VACARB
 GK25KANR024,HARSHITHA.G,Kannada,8.05,6.52,7.29,KU4VACKAN201,Kannada,Pref 1,KU4VACSAN102,Sanskrit,Pref 1
 GK25HISR037,NITHYA B,History,7.43,7.10,7.26,KU4VACPOL203,Political Science,Pref 1,Not Allotted,,N/A
 GK25HISR032,Junana D.M,History,7.57,6.95,7.26,KU4VACMAL102,Malayalam,Pref 1,Not Allotted,,N/A
-GK25MATR010,Sradha K,Mathematics,7.43,7.10,7.26,KU4VACMAT203,Mathematics,Pref 1,Not Allotted,,N/A
+GK25MATR010,Sradha K,Mathematics,7.43,7.10,7.26,KU4VACMAT203,Mathematics,Pref 1,KU4VACSCS105,Computer Science,Manual Allotment
 GK25HISR012,Fathimath salva N,History,7.19,7.29,7.24,KU4VACHIN105,Hindi,Pref 1,KU4VACHIN106,Hindi,Pref 1
 GK25MALR013,Fathimath Hanana,Malayalam,7.38,7.10,7.24,KU4VACENG205,English,Pref 1,Not Allotted,,N/A
 GK25MATR019,Kadeejath nawsheena,Mathematics,7.19,7.29,7.24,KU4VACMAT203,Mathematics,Pref 1,KU4VACKAN202,Kannada,Pref 1
@@ -307,11 +307,11 @@ GK25ECOR024,Pavithra,Economics,7.57,6.76,7.17,KU4VACENG205,English,Pref 1,KU4VAC
 GK25ARBR018,Fathimath Rumana R R,Arabic,7.38,6.95,7.17,KU4VACENG205,English,Pref 2,KU4VACARB204,Arabic,Pref 2
 GK25BOTR001,Adheela Aysha I T,Botany,7.81,6.48,7.14,KU4VACBOT124,Botany,Pref 1,KU4VACARB204,Arabic,Pref 2
 GK25ECOR028,Zainaba thasra B,Economics,7.33,6.95,7.14,KU4VACHIS202,History,Pref 1,Not Allotted,,N/A
-GK25CSCR004,Fathima Fahmi A.P,Computer Science,7.62,6.67,7.14,KU4VACENG205,English,Pref 1,Not Allotted,,N/A
+GK25CSCR004,Fathima Fahmi A.P,Computer Science,7.62,6.67,7.14,KU4VACENG205,English,Pref 1,KU4VACSCS105,Computer Science,Manual Allotment
 GK25MALR010,Deepa Madhavan k,Malayalam,7.71,6.48,7.10,KU4VACMAL102,Malayalam,Pref 1,Not Allotted,,N/A
 GK25GELR004,HARINANDA. C,Geology,7.38,6.81,7.09,KU4VACPHY102,Physics,Pref 1,KU4VACPHY103,Physics,Pref 2
 GK25ZOOR031,HRITHIKA,Zoology,7.24,6.90,7.07,KU4VACMAL102,Malayalam,Pref 1,Not Allotted,,N/A
-GK25GELR020,Sreelakshmi Raveendran,Geology,7.24,6.90,7.07,KU4VACHIS202,History,Pref 2,Not Allotted,,N/A
+GK25GELR020,Sreelakshmi Raveendran,Geology,7.24,6.90,7.07,KU4VACHIS202,History,Pref 2,KU4VACSCS105,Computer Science,Manual Allotment
 GK25HISR014,SHINU S S,History,7.19,6.90,7.04,KU4VACHIS202,History,Pref 1,KU4VACHIN106,Hindi,Pref 2
 GK25ECOR042,Praveena.P,Economics,7.19,6.90,7.04,KU4VACPOL203,Political Science,Pref 2,Not Allotted,,N/A
 GK25CHER002,Aleemath Mashiha M,Chemistry,7.29,6.76,7.03,KU4VACENG205,English,Pref 2,KU4VACPHY103,Physics,Pref 2
@@ -330,19 +330,19 @@ GK25HISR015,Asiya shifana,B.A HISTORY,6.90,6.95,6.93,KU4VACENG205,English,Pref 1
 GK25HISR016,REKHA CH,History,7.29,6.52,6.90,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25MALR029,VIJINA R,Malayalam,7.52,6.29,6.90,KU4VACHIS202,History,Pref 2,Not Allotted,,N/A
 GK25KANR007,Pavitha.M,Kannada,7.29,6.52,6.90,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
-GK25CHER034,Nabeesath Misiriya P,Chemistry,7.67,6.10,6.88,KU4VACBOT124,Botany,Pref 2,Not Allotted,,N/A
+GK25CHER034,Nabeesath Misiriya P,Chemistry,7.67,6.10,6.88,KU4VACBOT124,Botany,Pref 2,KU4VACPHY103,Physics,Manual Allotment
 GK25ECOR025,Rakshitha. B,Economics,7.05,6.71,6.88,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25ARBR009,Ayshath Shahima Sherin,Arabic,7.10,6.67,6.88,KU4VACENG205,English,Pref 1,KU4VACARB204,Arabic,Pref 2
 GK25PHYR006,Anushree k,Physics,7.10,6.62,6.86,KU4VACPHY102,Physics,Pref 1,KU4VACPHY103,Physics,Pref 2
 GK25ARBR005,Ayshath Farzana C.S,Arabic,7.00,6.71,6.86,KU4VACHIS202,History,Pref 3,KU4VACARB204,Arabic,Pref 2
 GK25ENGR013,Chaithra.B,English,6.24,7.48,6.86,KU4VACKAN201,Kannada,Pref 1,KU4VACHIN106,Hindi,Pref 1
 GK25MATR002,HALEEMATH FAHIMA,Mathematics,7.19,6.48,6.84,KU4VACMAT203,Mathematics,Pref 1,KU4VACPHY103,Physics,Pref 2
-GK25BOTR023,Rakshitha R,Botany,6.95,6.71,6.83,KU4VACBOT124,Botany,Pref 2,Not Allotted,,N/A
-GK25MATR011,Vaigha Chandran,Mathematics,7.38,6.29,6.83,KU4VACMAT203,Mathematics,Pref 1,Not Allotted,,N/A
+GK25BOTR023,Rakshitha R,Botany,6.95,6.71,6.83,KU4VACBOT124,Botany,Pref 2,KU4VACSCS105,Computer Science,Manual Allotment
+GK25MATR011,Vaigha Chandran,Mathematics,7.38,6.29,6.83,KU4VACMAT203,Mathematics,Pref 1,KU4VACSCS105,Computer Science,Manual Allotment
 GK25PHYR018,Adithyan M,Physics,8.48,5.14,6.81,KU4VACPHY102,Physics,Pref 1,KU4VACPHY103,Physics,Pref 2
-GK25BOTR022,Parvathi.k,Botany,6.86,6.76,6.81,KU4VACBOT124,Botany,Pref 2,Not Allotted,,N/A
+GK25BOTR022,Parvathi.k,Botany,6.86,6.76,6.81,KU4VACBOT124,Botany,Pref 2,KU4VACSCS105,Computer Science,Manual Allotment
 GK25CSCR018,Nikith k,Computer Science,6.81,6.81,6.81,KU4VACHIN105,Hindi,Pref 2,KU4VACHIN106,Hindi,Pref 1
-GK25CHER039,Geo George,Chemistry,6.52,7.10,6.81,KU4VACHIS202,History,Pref 3,Not Allotted,,N/A
+GK25CHER039,Geo George,Chemistry,6.52,7.10,6.81,KU4VACHIS202,History,Pref 3,KU4VACPHY103,Physics,Manual Allotment
 GK25KANR030,Preethika.A,Kannada,7.14,6.48,6.81,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25BOTR004,IRFANA THASNI C A,Botany,7.52,6.05,6.79,KU4VACBOT124,Botany,Pref 1,KU4VACSCS105,Computer Science,Pref 2
 GK25ARBR038,Muhammad mahroof y m,Arabic,6.76,6.81,6.79,KU4VACCOM101,Commerce,Pref 1,KU4VACARB204,Arabic,Pref 3
@@ -364,21 +364,21 @@ GK25HISR043,Vidya. K,History,6.71,6.52,6.62,KU4VACPOL203,Political Science,Pref 
 GK25ARBR025,Khadeejath nehla,Arabic,7.57,5.67,6.62,KU4VACHIS202,History,Pref 3,KU4VACARB204,Arabic,Pref 2
 GK25CCOR012,MUHAMMED NAZIM N C,Commerce,6.76,6.48,6.62,KU4VACCOM101,Commerce,Pref 2,KU4VACARB204,Arabic,Pref 2
 GK25ECOR036,Diksha D,Economics,6.57,6.62,6.60,KU4VACPOL203,Political Science,Pref 1,Not Allotted,,N/A
-GK25CSCR027,Vishnu Priya k,Computer Science,6.57,6.57,6.57,KU4VACHIS202,History,Pref 2,Not Allotted,,N/A
+GK25CSCR027,Vishnu Priya k,Computer Science,6.57,6.57,6.57,KU4VACHIS202,History,Pref 2,KU4VACSCS105,Computer Science,Manual Allotment
 GK25CHER028,Deekshith M R,Chemistry,5.76,7.33,6.54,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25KANR026,Krithi A,Kannada,6.57,6.43,6.50,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25GELR006,Pooja purushothaman,Geology,6.67,6.29,6.48,KU4VACPHY102,Physics,Pref 2,KU4VACPHY103,Physics,Pref 2
 GK25HISR013,Thanusha R,History,6.48,6.48,6.48,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25MATR014,MUHAMMED SHANIF A P,Mathematics,7.67,5.24,6.46,KU4VACMAT203,Mathematics,Pref 1,KU4VACSCS105,Computer Science,Pref 1
 GK25MATR016,Deepashree S,Mathematics,7.29,5.57,6.43,KU4VACMAT203,Mathematics,Pref 1,KU4VACPHY103,Physics,Pref 1
-GK25CSCR021,Anusha p,Computer Science,6.24,6.57,6.41,KU4VACMAT203,Mathematics,Pref 3,Not Allotted,,N/A
+GK25CSCR021,Anusha p,Computer Science,6.24,6.57,6.41,KU4VACMAT203,Mathematics,Pref 3,KU4VACSCS105,Computer Science,Manual Allotment
 GK25CHER027,Chethan kumar k,Chemistry,7.10,5.71,6.40,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25MATR012,Abhishek G,Mathematics,6.67,6.10,6.38,KU4VACMAT203,Mathematics,Pref 1,KU4VACSCS105,Computer Science,Pref 3
 GK25ENGR025,Sameeksha.p,English,5.67,7.10,6.38,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25ENGR034,SIDHARTH P,English,6.95,5.76,6.36,KU4VACHIS202,History,Pref 2,Not Allotted,,N/A
 GK25ZOOR019,Rithesh K M,Zoology,6.67,6.05,6.36,KU4VACPHY102,Physics,Pref 3,Not Allotted,,N/A
 GK25MALR018,Khadeejath Azmeena,Malayalam,6.33,6.29,6.31,KU4VACHIS202,History,Pref 1,Not Allotted,,N/A
-GK25MATR015,VISHNU V S,Mathematics,7.24,5.38,6.31,Not Allotted,,N/A,Not Allotted,,N/A
+GK25MATR015,VISHNU V S,Mathematics,7.24,5.38,6.31,Not Allotted,,N/A,KU4VACSCS105,Computer Science,Manual Allotment
 GK25CHER008,Abbas safwan s,Chemistry,6.48,6.14,6.31,KU4VACBOT124,Botany,Pref 2,KU4VACPHY103,Physics,Pref 3
 GK25HISR007,ADHYASREEDEV K Y,History,6.48,6.10,6.29,KU4VACHIS202,History,Pref 1,Not Allotted,,N/A
 GK25KANR020,Farhana p,Kannada,6.81,5.71,6.26,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
@@ -393,7 +393,7 @@ GK25HISR001,Ayshath Eshana m,History,5.67,6.67,6.17,KU4VACPOL203,Political Scien
 GK25MALR025,Revathi manoj,Malayalam,6.67,5.67,6.17,KU4VACPOL203,Political Science,Pref 2,KU4VACSAN102,Sanskrit,Pref 3
 GK25MALR026,Shivanandana,Malayalam,6.86,5.48,6.17,KU4VACPOL203,Political Science,Pref 2,KU4VACSAN102,Sanskrit,Pref 3
 GK25CCOR029,Anjali,Commerce,6.38,5.95,6.17,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
-GK25CHER015,Fathimath Shaheema P A,Chemistry,6.71,5.57,6.14,KU4VACBOT124,Botany,Pref 1,Not Allotted,,N/A
+GK25CHER015,Fathimath Shaheema P A,Chemistry,6.71,5.57,6.14,KU4VACBOT124,Botany,Pref 1,KU4VACPHY103,Physics,Manual Allotment
 GK25CSCR019,Nithinraj A,Computer Science,6.00,6.24,6.12,Not Allotted,,N/A,KU4VACHIN106,Hindi,Pref 1
 GK25ECOR026,Rakshitha C.H,Economics,6.67,5.57,6.12,KU4VACPOL203,Political Science,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25ECOR031,Arshna.s.k,Economics,6.24,5.95,6.10,KU4VACPOL203,Political Science,Pref 1,KU4VACSAN102,Sanskrit,Pref 3
@@ -408,15 +408,15 @@ GK25MALR017,Jasmine Fathima,Malayalam,6.81,5.19,6.00,KU4VACPOL203,Political Scie
 GK25MATR013,ARJUN K V,Mathematics,6.67,5.29,5.98,KU4VACMAT203,Mathematics,Pref 1,KU4VACPHY103,Physics,Pref 3
 GK25HISR022,Aryamohan T,History,6.38,5.57,5.97,KU4VACHIS202,History,Pref 2,Not Allotted,,N/A
 GK25ECOR044,Shruthika. K,Economics,6.52,5.43,5.97,KU4VACHIS202,History,Pref 3,Not Allotted,,N/A
-GK25CHER016,Nandana Jayan,Chemistry,6.38,5.48,5.93,Not Allotted,,N/A,Not Allotted,,N/A
+GK25CHER016,Nandana Jayan,Chemistry,6.38,5.48,5.93,Not Allotted,,N/A,KU4VACPHY103,Physics,Manual Allotment
 GK25KANR008,THRISHA P,Kannada,6.62,5.19,5.91,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25GELR013,DEVIKA P,Geology,6.52,5.29,5.90,KU4VACHIN105,Hindi,Pref 3,KU4VACHIN106,Hindi,Pref 3
-GK25MATR029,Zainabath Zulfa MK,Mathematics,5.43,6.19,5.81,KU4VACHIS202,History,Pref 3,Not Allotted,,N/A
+GK25MATR029,Zainabath Zulfa MK,Mathematics,5.43,6.19,5.81,KU4VACHIS202,History,Pref 3,KU4VACSCS105,Computer Science,Manual Allotment
 GK25KANR004,Ayshath Saira BH,Kannada,6.29,5.24,5.77,KU4VACHIS202,History,Pref 2,KU4VACKAN202,Kannada,Pref 3
 GK25PHYR007,Bhuvana k,Physics,6.24,5.14,5.69,KU4VACPHY102,Physics,Pref 2,KU4VACPHY103,Physics,Pref 2
 GK25ECOR023,Nireeksha K N,Economics,5.71,5.67,5.69,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25GELR014,FATHIMATH RAMSEENA PK,Geology,5.95,5.43,5.69,KU4VACHIN105,Hindi,Pref 3,KU4VACHIN106,Hindi,Pref 1
-GK25BOTR014,Abhirami.s,Botany,5.67,5.67,5.67,KU4VACPHY102,Physics,Pref 3,Not Allotted,,N/A
+GK25BOTR014,Abhirami.s,Botany,5.67,5.67,5.67,KU4VACPHY102,Physics,Pref 3,KU4VACSCS105,Computer Science,Manual Allotment
 GK25KANR023,Haleemath farhana,Kannada,5.52,5.81,5.66,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
 GK25HISR036,Navya.E,History,5.90,5.29,5.60,KU4VACHIS202,History,Pref 2,Not Allotted,,N/A
 GK25KANR032,SHLAGHYA,Kannada,6.24,4.86,5.55,KU4VACKAN201,Kannada,Pref 1,KU4VACKAN202,Kannada,Pref 1
@@ -434,7 +434,7 @@ GK25CCOR013,Zayed OM,Commerce,4.67,5.48,5.08,Not Allotted,,N/A,Not Allotted,,N/A
 GK25MATR003,Athulya P V,Mathematics,5.19,4.86,5.03,KU4VACPHY102,Physics,Pref 2,KU4VACPHY103,Physics,Pref 1
 GK25ARBR034,AHAMED KABEER AFTHA,Arabic,4.86,5.14,5.00,KU4VACHIS202,History,Pref 3,Not Allotted,,N/A
 GK25CSCR026,Mohammed Marwan Muneer,Computer Science,6.76,3.19,4.97,KU4VACHIS202,History,Pref 2,KU4VACSCS105,Computer Science,Pref 2
-GK25CHER036,Najiha husna,Chemistry,4.33,5.57,4.95,Not Allotted,,N/A,Not Allotted,,N/A
+GK25CHER036,Najiha husna,Chemistry,4.33,5.57,4.95,Not Allotted,,N/A,KU4VACPHY103,Physics,Manual Allotment
 GK25HISR041,Sreenanda. M,History,4.48,5.24,4.86,KU4VACHIS202,History,Pref 2,Not Allotted,,N/A
 GK25MALR011,Fathimath Ashreena,Malayalam,5.19,4.43,4.81,KU4VACPOL203,Political Science,Pref 3,Not Allotted,,N/A
 GK25ARBR035,Ahammad moideen,Arabic,4.81,4.81,4.81,Not Allotted,,N/A,Not Allotted,,N/A
@@ -449,10 +449,10 @@ GK25KANR022,Fathimath Afna,Kannada,4.10,4.38,4.24,KU4VACKAN201,Kannada,Pref 1,KU
 GK25MALR032,ARYAN k chandran,Malayalam,4.52,3.81,4.17,Not Allotted,,N/A,Not Allotted,,N/A
 GK25CSCR006,Fathimath Thabshira C.B,Computer Science,8.29,0.00,4.14,Not Allotted,,N/A,KU4VACSCS105,Computer Science,Pref 2
 GK25MALR001,Muhammad shakir km,BA MALAYALAM,5.52,2.52,4.02,Not Allotted,,N/A,Not Allotted,,N/A
-GK25CHER004,Fathima ca,Chemistry,2.52,5.24,3.88,Not Allotted,,N/A,Not Allotted,,N/A
+GK25CHER004,Fathima ca,Chemistry,2.52,5.24,3.88,Not Allotted,,N/A,KU4VACPHY103,Physics,Manual Allotment
 GK25CCOR044,Dhanush M,Commerce,4.86,2.86,3.86,KU4VACPOL203,Political Science,Pref 1,Not Allotted,,N/A
 GK25HISR046,JISHNU SHEKAR K,History,2.67,4.76,3.71,KU4VACPOL203,Political Science,Pref 2,Not Allotted,,N/A
-GK25BOTR017,Ashitha k,Botany,4.52,2.76,3.64,KU4VACPHY102,Physics,Pref 3,Not Allotted,,N/A
+GK25BOTR017,Ashitha k,Botany,4.52,2.76,3.64,KU4VACPHY102,Physics,Pref 3,KU4VACSCS105,Computer Science,Manual Allotment
 GK25ECOR010,ABOOBAKER SIDDIQ CM,Economics,2.57,4.62,3.59,Not Allotted,,N/A,Not Allotted,,N/A
 GK25HISR047,Mohammad Ashfaq B.A,History,0.00,7.10,3.55,KU4VACPOL203,Political Science,Pref 1,Not Allotted,,N/A
 GK25HISR035,KESIYA RAGHAVAN,History,6.90,0.00,3.45,KU4VACPOL203,Political Science,Pref 3,Not Allotted,,N/A
@@ -467,7 +467,7 @@ GK25ECOR051,Nishal,Economics,3.95,0.00,1.98,Not Allotted,,N/A,Not Allotted,,N/A
 GK25HISR018,Akhilesh,History,3.71,0.00,1.85,KU4VACKAN201,Kannada,Pref 1,Not Allotted,,N/A
 GK25ECOR018,Amal krishnan ck,Economics,3.10,0.57,1.83,Not Allotted,,N/A,KU4VACHIN106,Hindi,Pref 2
 GK25ARBR026,Khaeejath Safeena MA,Arabic,1.43,1.86,1.65,Not Allotted,,N/A,Not Allotted,,N/A
-GK25CHER009,Ahammed ajmal irfan,Chemistry,0.00,2.71,1.35,Not Allotted,,N/A,Not Allotted,,N/A
+GK25CHER009,Ahammed ajmal irfan,Chemistry,0.00,2.71,1.35,Not Allotted,,N/A,KU4VACPHY103,Physics,Manual Allotment
 GK25CCOR003,AYSHATH SHANIYA K.A,Commerce,0.71,1.86,1.29,Not Allotted,,N/A,Not Allotted,,N/A
 GK25MALR034,Rejimon v,Malayalam,1.52,0.86,1.19,KU4VACPOL203,Political Science,Pref 3,Not Allotted,,N/A
 GK25KANR014,Prajwal p,BA Kannada,1.71,0.00,0.85,KU4VACKAN201,Kannada,Pref 1,Not Allotted,,N/A
