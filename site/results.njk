@@ -20,6 +20,13 @@ permalink: "results/index.html"
   <main class="container">
     <div class="nav-row">
       <a class="back-link" href="../index.html">&larr; Back to Home</a>
+      <span class="badge-pill" id="resultCountBadge"></span>
+    </div>
+
+    <div class="print-header">
+      <div class="print-kicker">Government College Kasaragod • FYUGP</div>
+      <h2 id="printTitle">Course Allotment Results</h2>
+      <div class="print-meta" id="printMeta"></div>
     </div>
 
     <section class="controls">
@@ -30,7 +37,25 @@ permalink: "results/index.html"
         <button class="mode-btn" id="btnCourse" onclick="setMode('courses')">Course Wise</button>
       </div>
 
-      <div class="pill-grid" id="itemGrid"></div>
+      <div class="type-tabs" id="typeTabs" role="tablist" aria-label="Filter by course type" style="display: none;"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-top">
+        <input
+          class="filter-input"
+          id="resultFilter"
+          type="search"
+          placeholder="Filter departments..."
+          oninput="renderResults()"
+        />
+        <div class="actions">
+          <button class="btn btn-primary" onclick="window.print()">Print / PDF</button>
+        </div>
+      </div>
+
+      <div id="resultTableWrap"></div>
+      <div class="mobile-list" id="resultMobList"></div>
     </section>
   </main>
 
@@ -38,6 +63,7 @@ permalink: "results/index.html"
     const INDEX = {{ allotments.semesters | json | safe }};
     let semIdx = 0;
     let mode = 'departments';
+    let activeType = 'ALL';
 
     function init() {
       const hash = window.location.hash.replace('#', '');
@@ -49,31 +75,175 @@ permalink: "results/index.html"
           ${esc(s.label)}<span>${esc(s.subtitle)}</span>
         </button>
       `).join('');
-      renderLinks();
+
+      updateControls();
+      renderResults();
     }
 
     function selectSem(i) {
       semIdx = i;
+      activeType = 'ALL';
       window.location.hash = INDEX[i].id;
-      document.querySelectorAll('.sem-btn').forEach((b, idx) => b.classList.toggle('active', idx === i));
-      renderLinks();
+      document.querySelectorAll('#semTabs .sem-btn').forEach((b, idx) => b.classList.toggle('active', idx === i));
+      updateControls();
+      renderResults();
     }
 
     function setMode(m) {
       mode = m;
+      activeType = 'ALL';
       document.getElementById('btnDept').classList.toggle('active', m === 'departments');
       document.getElementById('btnCourse').classList.toggle('active', m === 'courses');
-      renderLinks();
+      document.getElementById('resultFilter').placeholder = m === 'courses'
+        ? 'Filter courses by code, name, or department...'
+        : 'Filter departments...';
+      updateControls();
+      renderResults();
     }
 
-    function renderLinks() {
-      const list = INDEX[semIdx][mode] || [];
-      document.getElementById('itemGrid').innerHTML = list.map(item => `
-        <a class="item-link" href="../${esc(item.urlPath)}">
-          <span class="name">${esc(item.name)}</span>
-          <span class="count">${item.count}</span>
-        </a>
-      `).join('') || '<div class="empty">No lists available.</div>';
+    function selectType(t) {
+      activeType = t;
+      document.querySelectorAll('#typeTabs .type-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.type === t);
+      });
+      renderResults();
+    }
+
+    function updateControls() {
+      const tabsEl = document.getElementById('typeTabs');
+      if (mode !== 'courses') {
+        tabsEl.innerHTML = '';
+        tabsEl.style.display = 'none';
+        return;
+      }
+
+      const list = (INDEX[semIdx] && INDEX[semIdx].courses) || [];
+      const types = [...new Set(list.map(c => c.type).filter(Boolean))];
+      if (types.length <= 1) {
+        tabsEl.innerHTML = '';
+        tabsEl.style.display = 'none';
+        return;
+      }
+
+      tabsEl.style.display = 'flex';
+      const allBtn = `<button class="type-btn ${activeType === 'ALL' ? 'active' : ''}" data-type="ALL" onclick="selectType('ALL')">All (${list.length})</button>`;
+      const typeBtns = types.map(t => {
+        const cnt = list.filter(c => c.type === t).length;
+        return `<button class="type-btn ${activeType === t ? 'active' : ''}" data-type="${esc(t)}" onclick="selectType(this.dataset.type)">${esc(t)} (${cnt})</button>`;
+      }).join('');
+      tabsEl.innerHTML = allBtn + typeBtns;
+    }
+
+    function renderResults() {
+      const sem = INDEX[semIdx];
+      const list = (sem && sem[mode]) || [];
+      const q = (document.getElementById('resultFilter').value || '').trim().toLowerCase();
+
+      const byType = (mode === 'courses' && activeType !== 'ALL')
+        ? list.filter(c => c.type === activeType)
+        : list;
+
+      const filtered = q
+        ? byType.filter(item => {
+            const hay = mode === 'courses'
+              ? `${item.code} ${item.title} ${item.dept} ${item.type}`
+              : item.name;
+            return hay.toLowerCase().includes(q);
+          })
+        : byType;
+
+      const noun = mode === 'courses' ? 'Courses' : 'Departments';
+      document.getElementById('resultCountBadge').textContent = (q || (mode === 'courses' && activeType !== 'ALL'))
+        ? `Showing ${filtered.length} of ${list.length} ${noun}`
+        : `${list.length} ${noun}`;
+
+      const modeLabel = mode === 'courses'
+        ? (activeType === 'ALL' ? 'Course Wise' : `Course Wise • ${activeType}`)
+        : 'Department Wise';
+      document.getElementById('printTitle').textContent = `${sem ? sem.label : 'Allotment'} — ${modeLabel}`;
+      document.getElementById('printMeta').textContent = `${sem && sem.subtitle ? sem.subtitle + ' • ' : ''}${filtered.length} ${noun}`;
+
+      const tableWrap = document.getElementById('resultTableWrap');
+      const mobList = document.getElementById('resultMobList');
+
+      if (!filtered.length) {
+        tableWrap.innerHTML = '<div class="empty">No matching lists found.</div>';
+        mobList.innerHTML = '';
+        return;
+      }
+
+      if (mode === 'courses') {
+        tableWrap.innerHTML = `
+          <table class="desktop-table course-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Type</th>
+                <th>Department</th>
+                <th>Allotted</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${filtered.map((item, idx) => `
+                <tr>
+                  <td>${idx + 1}</td>
+                  <td><a class="table-link" href="../${esc(item.urlPath)}">${esc(item.code)}</a></td>
+                  <td><a class="table-link-plain" href="../${esc(item.urlPath)}">${esc(item.title)}</a></td>
+                  <td>${item.type ? `<span class="course-type">${esc(item.type)}</span>` : '—'}</td>
+                  <td>${esc(item.dept || '—')}</td>
+                  <td><strong>${item.count}</strong></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+
+        mobList.innerHTML = filtered.map((item, idx) => `
+          <a class="m-card m-card-link" href="../${esc(item.urlPath)}">
+            <div class="m-card-head">
+              <span>${idx + 1}. ${esc(item.code)}</span>
+              <span>${item.count} students</span>
+            </div>
+            <div class="m-card-sub">${esc(item.title)}</div>
+            <div class="m-tags">
+              ${item.type ? `<span class="m-tag"><strong>Type:</strong> ${esc(item.type)}</span>` : ''}
+              ${item.dept ? `<span class="m-tag"><strong>Dept:</strong> ${esc(item.dept)}</span>` : ''}
+            </div>
+          </a>
+        `).join('');
+      } else {
+        tableWrap.innerHTML = `
+          <table class="desktop-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Department</th>
+                <th>Allotted Students</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${filtered.map((item, idx) => `
+                <tr>
+                  <td>${idx + 1}</td>
+                  <td><a class="table-link" href="../${esc(item.urlPath)}">${esc(item.name)}</a></td>
+                  <td><strong>${item.count}</strong></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+
+        mobList.innerHTML = filtered.map((item, idx) => `
+          <a class="m-card m-card-link" href="../${esc(item.urlPath)}">
+            <div class="m-card-head">
+              <span>${idx + 1}. ${esc(item.name)}</span>
+              <span>${item.count} students</span>
+            </div>
+          </a>
+        `).join('');
+      }
     }
 
     function esc(s) {

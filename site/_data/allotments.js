@@ -109,13 +109,28 @@ export default function () {
     }
 
     const courseCatalog = loadCourseCatalog(sem, publishedUrlByCode);
+    const catalogByCode = Object.fromEntries(courseCatalog.map((c) => [c.code, c]));
 
     semesters.push({
       id: sem.id,
       label: sem.label,
       subtitle: sem.subtitle,
       departments: departments.map(({ name, urlPath, count }) => ({ name, urlPath, count })),
-      courses: courses.map(({ name, urlPath, count }) => ({ name, urlPath, count })),
+      courses: courses.map(({ name, urlPath, count }) => {
+        const parts = name.split(" - ");
+        const code = parts[0].trim();
+        const fallbackTitle = parts.slice(1).join(" - ").trim();
+        const meta = catalogByCode[code] || {};
+        return {
+          name,
+          code,
+          title: meta.title || fallbackTitle || code,
+          dept: meta.dept || "",
+          type: meta.type || sem.defaultType || "",
+          urlPath,
+          count,
+        };
+      }),
       courseCatalog,
     });
 

@@ -161,8 +161,8 @@ permalink: "courses/index.html"
             ${filtered.map((item, idx) => `
                 <tr>
                   <td>${idx + 1}</td>
-                  <td>${item.urlPath ? `<a class="table-link" href="../${esc(item.urlPath)}">${esc(item.code)}</a>` : `<strong>${esc(item.code)}</strong>`}</td>
-                  <td>${item.urlPath ? `<a class="table-link-plain" href="../${esc(item.urlPath)}">${esc(item.title)}</a>` : esc(item.title)}</td>
+                  <td><strong>${esc(item.code)}</strong></td>
+                  <td>${esc(item.title)}</td>
                   <td>${item.type ? `<span class="course-type">${esc(item.type)}</span>` : '—'}</td>
                   <td>${esc(item.dept || '—')}</td>
                 </tr>
@@ -171,21 +171,18 @@ permalink: "courses/index.html"
         </table>
       `;
 
-      mobList.innerHTML = filtered.map((item, idx) => {
-        const inner = `
-          <div class="m-card-head">
-            <span>${idx + 1}. ${esc(item.code)}</span>
-            ${item.type ? `<span class="course-type">${esc(item.type)}</span>` : ''}
+      mobList.innerHTML = filtered.map((item, idx) => `
+          <div class="m-card">
+            <div class="m-card-head">
+              <span>${idx + 1}. ${esc(item.code)}</span>
+              ${item.type ? `<span class="course-type">${esc(item.type)}</span>` : ''}
+            </div>
+            <div class="m-card-sub">${esc(item.title)}</div>
+            <div class="m-tags">
+              ${item.dept ? `<span class="m-tag"><strong>Dept:</strong> ${esc(item.dept)}</span>` : ''}
+            </div>
           </div>
-          <div class="m-card-sub">${esc(item.title)}</div>
-          <div class="m-tags">
-            ${item.dept ? `<span class="m-tag"><strong>Dept:</strong> ${esc(item.dept)}</span>` : ''}
-          </div>
-        `;
-        return item.urlPath
-          ? `<a class="m-card m-card-link" href="../${esc(item.urlPath)}">${inner}</a>`
-          : `<div class="m-card">${inner}</div>`;
-      }).join('');
+        `).join('');
     }
 
     function esc(s) {
