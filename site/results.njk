@@ -38,9 +38,11 @@ permalink: "results/index.html"
       </div>
 
       <div class="type-tabs" id="typeTabs" role="tablist" aria-label="Filter by course type" style="display: none;"></div>
+
+      <div class="pill-grid" id="deptGrid"></div>
     </section>
 
-    <section class="card">
+    <section class="card" id="resultCard" style="display: none;">
       <div class="card-top">
         <input
           class="filter-input"
@@ -94,9 +96,6 @@ permalink: "results/index.html"
       activeType = 'ALL';
       document.getElementById('btnDept').classList.toggle('active', m === 'departments');
       document.getElementById('btnCourse').classList.toggle('active', m === 'courses');
-      document.getElementById('resultFilter').placeholder = m === 'courses'
-        ? 'Filter courses by code, name, or department...'
-        : 'Filter departments...';
       updateControls();
       renderResults();
     }
@@ -137,31 +136,41 @@ permalink: "results/index.html"
     function renderResults() {
       const sem = INDEX[semIdx];
       const list = (sem && sem[mode]) || [];
-      const q = (document.getElementById('resultFilter').value || '').trim().toLowerCase();
+      const deptGrid = document.getElementById('deptGrid');
+      const resultCard = document.getElementById('resultCard');
 
-      const byType = (mode === 'courses' && activeType !== 'ALL')
+      if (mode === 'departments') {
+        resultCard.style.display = 'none';
+        deptGrid.style.display = 'grid';
+        document.getElementById('resultCountBadge').textContent = `${list.length} Departments`;
+        deptGrid.innerHTML = list.map(item => `
+          <a class="item-link" href="../${esc(item.urlPath)}">
+            <span class="name">${esc(item.name)}</span>
+            <span class="count">${item.count}</span>
+          </a>
+        `).join('') || '<div class="empty">No lists available.</div>';
+        return;
+      }
+
+      deptGrid.style.display = 'none';
+      resultCard.style.display = 'block';
+
+      const q = (document.getElementById('resultFilter').value || '').trim().toLowerCase();
+      const byType = activeType !== 'ALL'
         ? list.filter(c => c.type === activeType)
         : list;
 
       const filtered = q
-        ? byType.filter(item => {
-            const hay = mode === 'courses'
-              ? `${item.code} ${item.title} ${item.dept} ${item.type}`
-              : item.name;
-            return hay.toLowerCase().includes(q);
-          })
+        ? byType.filter(item => `${item.code} ${item.title} ${item.dept} ${item.type}`.toLowerCase().includes(q))
         : byType;
 
-      const noun = mode === 'courses' ? 'Courses' : 'Departments';
-      document.getElementById('resultCountBadge').textContent = (q || (mode === 'courses' && activeType !== 'ALL'))
-        ? `Showing ${filtered.length} of ${list.length} ${noun}`
-        : `${list.length} ${noun}`;
+      document.getElementById('resultCountBadge').textContent = (q || activeType !== 'ALL')
+        ? `Showing ${filtered.length} of ${list.length} Courses`
+        : `${list.length} Courses`;
 
-      const modeLabel = mode === 'courses'
-        ? (activeType === 'ALL' ? 'Course Wise' : `Course Wise • ${activeType}`)
-        : 'Department Wise';
+      const modeLabel = activeType === 'ALL' ? 'Course Wise' : `Course Wise • ${activeType}`;
       document.getElementById('printTitle').textContent = `${sem ? sem.label : 'Allotment'} — ${modeLabel}`;
-      document.getElementById('printMeta').textContent = `${sem && sem.subtitle ? sem.subtitle + ' • ' : ''}${filtered.length} ${noun}`;
+      document.getElementById('printMeta').textContent = `${sem && sem.subtitle ? sem.subtitle + ' • ' : ''}${filtered.length} Courses`;
 
       const tableWrap = document.getElementById('resultTableWrap');
       const mobList = document.getElementById('resultMobList');
@@ -172,78 +181,46 @@ permalink: "results/index.html"
         return;
       }
 
-      if (mode === 'courses') {
-        tableWrap.innerHTML = `
-          <table class="desktop-table course-table">
-            <thead>
+      tableWrap.innerHTML = `
+        <table class="desktop-table course-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Course Code</th>
+              <th>Course Name</th>
+              <th>Type</th>
+              <th>Department</th>
+              <th>Allotted</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${filtered.map((item, idx) => `
               <tr>
-                <th>#</th>
-                <th>Course Code</th>
-                <th>Course Name</th>
-                <th>Type</th>
-                <th>Department</th>
-                <th>Allotted</th>
+                <td>${idx + 1}</td>
+                <td><a class="table-link" href="../${esc(item.urlPath)}">${esc(item.code)}</a></td>
+                <td><a class="table-link-plain" href="../${esc(item.urlPath)}">${esc(item.title)}</a></td>
+                <td>${item.type ? `<span class="course-type">${esc(item.type)}</span>` : '—'}</td>
+                <td>${esc(item.dept || '—')}</td>
+                <td><strong>${item.count}</strong></td>
               </tr>
-            </thead>
-            <tbody>
-              ${filtered.map((item, idx) => `
-                <tr>
-                  <td>${idx + 1}</td>
-                  <td><a class="table-link" href="../${esc(item.urlPath)}">${esc(item.code)}</a></td>
-                  <td><a class="table-link-plain" href="../${esc(item.urlPath)}">${esc(item.title)}</a></td>
-                  <td>${item.type ? `<span class="course-type">${esc(item.type)}</span>` : '—'}</td>
-                  <td>${esc(item.dept || '—')}</td>
-                  <td><strong>${item.count}</strong></td>
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        `;
+            `).join('')}
+          </tbody>
+        </table>
+      `;
 
-        mobList.innerHTML = filtered.map((item, idx) => `
-          <a class="m-card m-card-link" href="../${esc(item.urlPath)}">
-            <div class="m-card-head">
-              <span>${idx + 1}. ${esc(item.code)}</span>
-              <span>${item.count} students</span>
-            </div>
-            <div class="m-card-sub">${esc(item.title)}</div>
-            <div class="m-tags">
-              ${item.type ? `<span class="m-tag"><strong>Type:</strong> ${esc(item.type)}</span>` : ''}
-              ${item.dept ? `<span class="m-tag"><strong>Dept:</strong> ${esc(item.dept)}</span>` : ''}
-            </div>
-          </a>
-        `).join('');
-      } else {
-        tableWrap.innerHTML = `
-          <table class="desktop-table">
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>Department</th>
-                <th>Allotted Students</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${filtered.map((item, idx) => `
-                <tr>
-                  <td>${idx + 1}</td>
-                  <td><a class="table-link" href="../${esc(item.urlPath)}">${esc(item.name)}</a></td>
-                  <td><strong>${item.count}</strong></td>
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        `;
-
-        mobList.innerHTML = filtered.map((item, idx) => `
-          <a class="m-card m-card-link" href="../${esc(item.urlPath)}">
-            <div class="m-card-head">
-              <span>${idx + 1}. ${esc(item.name)}</span>
-              <span>${item.count} students</span>
-            </div>
-          </a>
-        `).join('');
-      }
+      mobList.innerHTML = filtered.map((item, idx) => `
+        <a class="m-card m-card-link" href="../${esc(item.urlPath)}">
+          <div class="m-card-head">
+            <span>${idx + 1}. ${esc(item.code)}</span>
+            <span>${item.count} students</span>
+          </div>
+          <div class="m-card-sub">${esc(item.title)}</div>
+          <div class="m-tags">
+            ${item.type ? `<span class="m-tag"><strong>Type:</strong> ${esc(item.type)}</span>` : ''}
+            ${item.dept ? `<span class="m-tag"><strong>Dept:</strong> ${esc(item.dept)}</span>` : ''}
+          </div>
+        </a>
+      `).join('');
     }
 
     function esc(s) {
